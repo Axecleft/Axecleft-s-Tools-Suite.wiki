@@ -2,7 +2,7 @@
 
 A **trap kit** is an item that holds the parts of a ready-built mechanical trap, packed to be set up somewhere else. A character carries it, uses it to set the trap on a scene, and may pack it up again later.
 
-> **[Screenshot: a trap kit on a character sheet]**
+> **<img width="1488" height="653" alt="image" src="https://github.com/user-attachments/assets/73fc8426-e837-4473-99c2-ca81443440e2" />**
 
 ## Getting a trap kit
 
