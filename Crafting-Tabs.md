@@ -111,6 +111,8 @@ Scrolls, potions and wands, and (while Psionics is on) power stones, psionic tat
 
 ## Rings, rods, staffs, wondrous
 
+> **<img width="621" height="891" alt="image" src="https://github.com/user-attachments/assets/5a2f7a1f-1b71-45a8-af11-68e7e1ad2bf9" />**
+
 Rings, rods, staffs and wondrous items (and psionic universal items) from your item compendiums (SRD). The base price is the market price; supplies cost half of it, and the XP is 1/25.
 
 | Control | What it does |
