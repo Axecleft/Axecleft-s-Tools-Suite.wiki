@@ -1,76 +1,54 @@
-# Treasure Lists and the Lists tab
+# Gems, Art Objects and Jewelry
 
-Your own entries for Axecleft's modules live in a journal named **Axecleft's Treasure Lists**: custom gems, art objects, materials, curses, price corrections, and the built-in entries you've switched off. Each list is a page with a table. Edit the tables in the journal directly, or use the Treasure Generator's **Lists** tab.
+**Where:** Treasure Generator → **Gems**, **Art Objects** and **Jewelry** tabs (from Axecleft's Gemstones).
 
-> **[Screenshot: the Axecleft's Treasure Lists journal]**
+Every choice can be set by hand or left on **Random**. Each tab ends with **How many** (*for each target*) and the [Put items in](Treasure-Generator#put-items-in) box.
 
-## The pages
+## Gems
 
-| Page | From | Columns |
-|---|---|---|
-| **Custom Gems** | Gemstones | Gem, Appraises As, Base Value (gp), Image, Description |
-| **Custom Art & Jewelry** | Gemstones | Object, Construction, Art or Jewelry, Weight (lb.), Image, Description |
-| **Custom Materials** | Gemstones | Material, Used For, Min Value Level, Max Value Level, Name As |
-| **Custom Embellishment Gems** | Gemstones | Gem, Min Value Level, Max Value Level |
-| **Custom Curses** | Treasure Generator | Curse, Table, Weight, Items, What it does, Penalties (buff). See [Cursed Items](Cursed-Items#custom-curses). |
-| **Price Corrections** | Treasure Generator | Item, Compendium, Price (gp), Note |
-| **Disabled Entries (module)** | each module | Name, List |
+> **[Screenshot: the Gems tab]**
 
-### Custom Gems
+| Control | What it does |
+|---|---|
+| **Gem lists** | Which gem lists to roll from: **SRD** (67 gems), **Homebrew** (376 more varieties) and **Custom** (your own, from the [Treasure Lists](Treasure-Lists)). The count of each is shown. |
+| **Base value** | One of the SRD gem values (10, 50, 100, 500, 1,000 or 5,000 gp, with the SRD's dice), or **Random (SRD odds)**. |
+| **Gem** | A specific gem from the ticked lists, or **Random**. The list follows the base value. |
+| **Size & quality** | **Use the homebrew size and quality variations**: when ticked, gems also get a size and a quality that multiply their value. |
+| **Size** | Tiny (×0.25), Small (×0.5), Standard (×1), Large (×2.5), Huge (×5), or **Random (5/15/60/15/5)**. |
+| **Quality** | Flawed (×0.25), Common (×0.5), Average (×1), Fine (×2.5), Exceptional (×5), or **Random (5/15/60/15/5)**. |
 
-- **Appraises As** is the name shown before the gem is appraised: a *Dragon's Eye Opal* appraises as *Opal*.
-- **Base Value** is one of the SRD gem values: 10, 50, 100, 500, 1,000 or 5,000.
-- **Image** and **Description** are optional.
+The preview line shows the **true value**: the dice × size × quality. Players see a rough value, and the gem's simpler "appraises as" name (a *Dragon's Eye Opal* shows as *Opal*), until it's appraised.
 
-### Custom Art & Jewelry
+These gem lists and the size/quality choice are also used for gems rolled on the [Treasure by Level](Treasure-by-Level) tab.
 
-- **Construction** decides which materials the object can be made of:
-  - **Molded**: metals, glass, ceramic;
-  - **Carved**: wood, bone, ivory, stone;
-  - **Clothing**: cloth, fur, hide;
-  - **Book**: paper, leather, silk.
-- **Art or Jewelry** decides which tab it appears on.
+## Art Objects and Jewelry
 
-### Custom Materials
+> **[Screenshot: the Art Objects tab]**
 
-- **Used For** lists the constructions it suits (Molded, Carved, Clothing, Book), separated by commas.
-- Random rolls only use a material at art values between its **Min** and **Max Value Level** (1 to 12).
-- **Name As** is optional: a "Wolf" material named as "Wolf Fur" gives "Wolf Fur Cloak".
+| Control | What it does |
+|---|---|
+| **Value** | One of the SRD's 12 art values, from **1: 1d10×10 gp** to **12: 2d6×1,000 gp**, or **Random (SRD odds)**. |
+| **Object** (Art) / **Piece** (Jewelry) | What it is (an amphora, a holy symbol, a tiara…), or **Random**. Each object has a construction: Molded, Carved, Clothing or Book. |
+| **Material** | What it's made of. The list only offers materials that suit the object's construction, grouped by whether they suit the chosen value. **Random (suits the value)** picks a fitting one. Some objects have their own material, shown as "(part of the object)". |
+| **Gemstone** | A gem set into it ("set with ruby", "inlaid with jade"), **None**, or **Random**. Random is more likely at higher values. Each gem shows the values it appears at. |
+| **Quality** | **Use the homebrew quality variations**: when ticked, the piece gets a workmanship that multiplies its value. |
+| **Workmanship** | Junk (×0.25), Common (×0.5), Average (×1), Fine (×2.5), Masterpiece (×5), or **Random (5/15/60/15/5)**. |
+| **Treasure by Level** (Art tab only) | **Art rolled by level can be jewelry too**: art rolled on the Treasure by Level tab can come out as jewelry. |
 
-### Custom Embellishment Gems
+The preview shows the value range and how many combinations are possible. The suite has 221 objects, 120 materials and 30 embellishment gems.
 
-Gemstones that can decorate art and jewelry ("set with ruby", "inlaid with jade"). Random rolls use them at art values between Min and Max Value Level (1 to 12).
+### Names
 
-### Price Corrections
+Names are built from the parts, for example *Fine, Silver Holy Symbol set with Topaz*, or *Wolf Fur Cloak*. The description says how it was made: "a holy symbol cast and worked in silver, set with topaz". In other languages the name follows that language's word order (see [Languages](Languages)).
 
-Fix the price of compendium items without editing the compendium.
-- **Compendium** is the compendium's id, for example `D35E.magicitems`. Leave it blank for any compendium.
-- Corrections apply to generated treasure and merchant stock.
-- Armory and Curios ship their own corrections for known wrong prices in D35E's compendiums; they're listed as built-in rows.
+## Adding your own
 
-### Disabled Entries
+Your own gems, art objects, materials and embellishment gems go on the [Treasure Lists](Treasure-Lists) pages: **Custom Gems**, **Custom Art & Jewelry**, **Custom Materials** and **Custom Embellishment Gems**.
 
-Built-in entries that should never be used, one page per module. **List** is the list they belong to (for example `gems`, `curses`), or `any`. A switched-off entry is never rolled or offered.
+## Module settings
 
-## The Lists tab
+In **Configure Settings → Axecleft's Gemstones**:
+- **Gem size & quality variations**: the default for the Size & quality tick box.
+- **Art & jewelry quality variations**: the default for the Quality tick box on the Art Objects and Jewelry tabs.
 
-**Where:** Treasure Generator → **Lists** tab.
-
-> **[Screenshot: the Lists tab]**
-
-- **List**: pick a list. It shows how many entries you've added and how many built-ins you've switched off.
-- **Add to List**: a form with that list's columns. Fill it in and press **Add to [list]**.
-- **Your entries**: your rows, each with **Remove**. Long lists show the first entries, "…and n more (see the journal)".
-- **Switch off built-in entries**: type a built-in entry's name, choose **This list** or **Every [module] list**, and press **Switch Off**. Switched-off entries go on the "Disabled Entries" page.
-- **Open Lists Journal**: opens the journal.
-
-## The shared library
-
-Every change is also saved to a library file, **Data/axecleft-treasure/treasure-lists.json** in your Foundry Data folder. Module updates never touch it, and every world on the server loads it at start-up, so your lists survive updates and follow you between worlds. Loading only ever adds rows (matched by name); it never deletes.
-
-- **Save to Library** / **Load from Library**: save or load by hand.
-- **Export** / **Import** (*Another Foundry server*): Export downloads all your lists, for every active module, as a file. Import merges such a file in (it only adds entries). Files exported by Gemstones 1.14 work too.
-
-Module settings (**Configure Settings**):
-- **Shared treasure lists library**: **Automatic** (save on every change and load at start-up) or **Manual** (only with the Save / Load buttons).
-- **Shared library folder**: the folder inside your Foundry Data folder that holds `treasure-lists.json`.
+Turn them off for plain SRD values.
