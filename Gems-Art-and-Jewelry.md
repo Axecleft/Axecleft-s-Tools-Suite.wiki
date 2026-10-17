@@ -6,7 +6,7 @@ Every choice can be set by hand or left on **Random**. Each tab ends with **How 
 
 ## Gems
 
-> **[Screenshot: the Gems tab]**
+> **<img width="606" height="710" alt="image" src="https://github.com/user-attachments/assets/b3fc91c0-c107-4322-aa87-1a6bfa25548e" />**
 
 | Control | What it does |
 |---|---|
