@@ -141,6 +141,8 @@ Craft (alchemy) by the SRD: raw materials cost ⅓ of the price; one check again
 
 ## Crystals, psicrowns
 
+> **<img width="620" height="737" alt="image" src="https://github.com/user-attachments/assets/01a89a10-544f-4083-934e-e19108f5fe52" />**
+
 Only while Psionics is on (Treasure Generator → [Generation Settings](Generation-Settings)). Supplies cost ½ of the price and the XP 1/25 of it.
 
 | Control | What it does |
