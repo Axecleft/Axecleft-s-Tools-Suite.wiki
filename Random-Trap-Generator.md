@@ -4,7 +4,7 @@
 
 Roll random traps by Challenge Rating and create D35E trap actors. Traps are built from SRD sample traps and the SRD trap-design rules, including poison and disease traps.
 
-> **[Screenshot: the Random Trap Generator]**
+> **<img width="1307" height="698" alt="image" src="https://github.com/user-attachments/assets/f2220c27-8db2-44b1-b1f8-853753150e43" />**
 
 ## The window
 
