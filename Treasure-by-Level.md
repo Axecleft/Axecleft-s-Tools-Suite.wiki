@@ -49,6 +49,9 @@ A line underneath shows an example, such as "1,234 gp + 56 sp + 78 cp is paid as
 
 ## Generation settings
 
+> ** <img width="609" height="659" alt="image" src="https://github.com/user-attachments/assets/c1eed2dd-0763-49b7-a550-10b639594723" />**
+> ** <img width="606" height="713" alt="image" src="https://github.com/user-attachments/assets/67c326f0-cece-4859-b636-19458246531f" />**
+
 At the bottom of the tab, the **Generation settings** section controls the extras that are added to random items: light, intelligence, inscriptions, sizes, poisons, curses, and the Psionics and Epic campaign switches. See [Generation Settings](Generation-Settings).
 
 ## Tips
