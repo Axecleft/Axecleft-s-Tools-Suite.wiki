@@ -126,6 +126,8 @@ Rings, rods, staffs and wondrous items (and psionic universal items) from your i
 
 ## Alchemical items
 
+> **<img width="624" height="688" alt="image" src="https://github.com/user-attachments/assets/6d0c24c5-0c05-40e8-b74d-bc002b53362c" />**
+
 Craft (alchemy) by the SRD: raw materials cost ⅓ of the price; one check against the item's DC.
 
 | Control | What it does |
