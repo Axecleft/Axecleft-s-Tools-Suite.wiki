@@ -1,29 +1,33 @@
-# Axecleft's Tool Suite
+**[Home](Home)**
 
-A set of Foundry VTT modules for the **D35E** (D&D 3.5) system that generate treasure, stock merchants, craft items and build traps, all by the 3.5 SRD.
+**Start here**
+- [Getting Started](Getting-Started)
 
-| Module | What it adds |
-|---|---|
-| **Axecleft's Gemstones** | SRD gems, art objects and jewelry, plus the shared Treasure Generator and Merchant Generator |
-| **Axecleft's Armory** | Weapons, armor, shields and ammunition: mundane, masterwork, special materials and magic; the Forge |
-| **Axecleft's Curios** | Potions, scrolls, wands, rings, rods, staffs, wondrous items and their psionic equivalents; the Curios Workshop |
-| **Axecleft's Traps, Poisons, and Diseases** | SRD traps, poisons and diseases; the Random Trap Generator, the Poison and Disease Creator and trap kits |
+**Treasure Generator**
+- [The window](Treasure-Generator)
+- [Treasure by Level](Treasure-by-Level)
+- [Generation Settings](Generation-Settings)
+- [Cursed Items](Cursed-Items)
+- [Token Loot](Token-Loot)
+- [Gems, Art and Jewelry](Gems-Art-and-Jewelry)
+- [Forge (Armory)](Forge)
+- [Curios Workshop](Curios-Workshop)
+- [Lists and the Treasure Lists journal](Treasure-Lists)
 
-Each module works on its own, and they work better together. The **Treasure Generator**, **Merchant Generator** and **Crafting** windows are shared: whichever modules you install add their own tabs and items to them.
+**Merchants**
+- [Merchant Generator](Merchant-Generator)
+- [Shop Tags](Shop-Tags)
 
-## Where to start
+**Crafting**
+- [The Crafting window](Crafting)
+- [Crafting tabs](Crafting-Tabs)
 
-- New to the suite? Read [Getting Started](Getting-Started).
-- Rolling treasure for an encounter: [Treasure by Level](Treasure-by-Level).
-- Setting up shops: [Merchant Generator](Merchant-Generator).
-- Letting players make items: [Crafting](Crafting).
-- Traps for a dungeon: [Random Trap Generator](Random-Trap-Generator).
+**Traps, Poisons, and Diseases**
+- [Random Trap Generator](Random-Trap-Generator)
+- [Poison and Disease Creator](Poison-and-Disease-Creator)
+- [Trap Kits and My Traps](Trap-Kits)
 
-## Versions
-
-- **Foundry VTT 13 and 14** with D35E 3.x: module versions **1.14.x**.
-- **Foundry VTT 11** with D35E 2.4.3: module versions **1.11.x** (separate downloads). Intelligent items need D35E 3.1 or later, so they are hidden on Foundry 11.
-
-## Getting help
-
-Report problems or ideas on the module's GitHub page. Please say which module and version, which Foundry and D35E versions, and what you clicked; a screenshot of the window and of the browser console (F12) helps a lot.
+**Reference**
+- [Module settings](Settings)
+- [Languages](Languages)
+- [FAQ](FAQ)
