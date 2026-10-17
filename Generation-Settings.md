@@ -6,7 +6,7 @@ These settings control the extras that Axecleft's modules add to **randomly gene
 
 Crafting tools (the [Forge](Forge) and the [Curios Workshop](Curios-Workshop)) can always add these extras by hand, whatever is set here.
 
-> **[Screenshot: the Generation settings section]**
+> **<img width="606" height="713" alt="image" src="https://github.com/user-attachments/assets/611b0351-ed58-4f96-a907-c66bbcc092ca" />**
 
 ## Campaign
 
