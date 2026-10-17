@@ -23,7 +23,7 @@ These gem lists and the size/quality choice are also used for gems rolled on the
 
 ## Art Objects and Jewelry
 
-> **[Screenshot: the Art Objects tab]**
+> **<img width="604" height="747" alt="image" src="https://github.com/user-attachments/assets/712fa48a-a89a-4091-ba2a-0d349de17388" />**
 
 | Control | What it does |
 |---|---|
