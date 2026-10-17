@@ -1,0 +1,74 @@
+# The Curios Workshop (Axecleft's Curios)
+
+**Where:** Treasure Generator → **Curios** tab.
+
+Make potions, scrolls, wands and spellbooks from any spell in your spell sources, and psionic tattoos, power stones and dorjes from your power sources. You can also make specific rings, rods, staffs and wondrous items, or roll random ones. Prices follow the SRD. Treasure starts unidentified.
+
+> **[Screenshot: the Curios tab]**
+
+## Make
+
+Choose what to make. The rest of the tab changes to fit.
+
+| Make | Notes |
+|---|---|
+| **Potion or oil** | One spell, 3rd level or lower (SRD). No spells with a range of personal. |
+| **Scroll (one spell)** | One spell. |
+| **Scroll (several spells)** | One master scroll holding several spells. |
+| **Wand** | One spell, 4th level or lower (SRD), 50 charges. |
+| **Spellbook** | The spells you list, or random spells. |
+| **Psionic tattoo**, **Power stone (one power)**, **Power stone (several powers)**, **Dorje** | The psionic versions (only while Psionics is on). |
+| **Cognizance crystal** | A crystal that stores power points. |
+| **Psicrown** | An SRD psicrown, or your own. |
+| **Specific ring, rod, staff or wondrous item** | Any such item from your item sources. |
+| **Random item (SRD tables)** | A random item from the category and grade you choose. |
+
+## Spells and powers
+
+| Control | What it does |
+|---|---|
+| **Spells** (or **Powers**) | One per line. Add **@** and a caster level to raise it: `Fireball @10`. Names can be in your world's language. |
+| **Scroll type** | **Arcane if the spell is arcane, else divine**, **Arcane**, or **Divine**. |
+| **Caster level** | Blank: the lowest caster level that can cast it. A higher caster level raises the price, as the SRD's formula does. |
+| **SRD limits** | **Ignore them (GM)**: allows any spell level, area spells in potions, and personal spells. For your own house-ruled items. |
+
+A line under the controls checks your spells as you type, and says what will be made or what's wrong.
+
+## Spellbooks
+
+| Control | What it does |
+|---|---|
+| **Spells** | **The spells I list** (in the Spells box) or **Random spells**. |
+| **Highest spell level** | With random spells: 0 (cantrips only) to 9. |
+| **Number of spells** | With random spells: random levels from 0 to the highest, with no duplicates. It stops early if the book is full (100 pages). |
+| **Spellbook class** | The class whose spellbook the spells go into when the owner learns them (default Wizard). |
+
+## Psionic items
+
+| Control | What it does |
+|---|---|
+| **Capacity** (cognizance crystal) | 1 to 17 power points, with its price. **Charged**: the crystal starts full. |
+| **Psicrown** | An SRD psicrown, with its power points, manifester level and price, or **Custom: the powers I list** (type the powers in the Powers box). |
+
+## Specific and random items
+
+| Control | What it does |
+|---|---|
+| **Item** | Type to search your item sources for a ring, rod, staff or wondrous item. |
+| **Category** and grade | For **Random item**: the category (potion, ring, rod, scroll, staff, wand, wondrous item) and **Minor**, **Medium** or **Major**. |
+| **Sheds light** | **By Generation settings (random)**, **No** or **Yes**. Rings, rods, staffs and wondrous items only. The look follows the item's school of magic. |
+| **Intelligent** | **By Generation settings (random)**, **No**, or **Yes (roll its mind and powers)**. Needs D35E 3.1 or later, so it's hidden on Foundry 11. |
+| **Cursed** | **No**, **Random curse (SRD tables)**, a curse type, or one of your custom curses. See [Cursed Items](Cursed-Items). |
+
+## How many
+
+**How many** to make (1–20). **Unidentified**: the items start unidentified (players see "Potion", "Scroll", "Wand"…).
+
+## GM only
+
+| Control | What it does |
+|---|---|
+| **Highest potion level** | SRD: 3rd. Raise it to let the GM make potions and tattoos of higher-level spells and powers here. Players' crafting always stays at 3rd. |
+| **Highest wand level** | SRD: 4th. Raise it for wands and dorjes in the same way. Players' crafting always stays at 4th. |
+
+Set [Put items in](Treasure-Generator#put-items-in) and press **Generate**.
