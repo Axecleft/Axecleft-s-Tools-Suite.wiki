@@ -48,6 +48,8 @@ The window has five tabs: **Merchant**, **Shop Types**, **People**, **Item Sourc
 | Lawless / thieves' haven | Twice the unappraised goods and poisons, prices −10% |
 | Epic campaign | Epic items in stock in any settlement (about 1 in 10 magic items, past the gp limit), every grade, gp limit ×10. Needs **Epic items** on in [Generation Settings](Generation-Settings#campaign). |
 
+> **<img width="1356" height="978" alt="merchant gen" src="https://github.com/user-attachments/assets/6e7b7f4c-ed9f-4af4-a705-af468be9934c" />**
+
 ### Prices and purse
 
 Click to expand.
