@@ -36,6 +36,8 @@ A line under the controls checks your spells as you type, and says what will be 
 
 ## Spellbooks
 
+> **<img width="602" height="1011" alt="image" src="https://github.com/user-attachments/assets/72c44ce0-3b3c-4eca-982f-d722d16f1e17" />**
+
 | Control | What it does |
 |---|---|
 | **Spells** | **The spells I list** (in the Spells box) or **Random spells**. |
