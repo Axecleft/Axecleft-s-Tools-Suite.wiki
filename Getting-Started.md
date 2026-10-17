@@ -48,7 +48,7 @@ The Treasure Generator also has a **Treasure** button at the top of the **Items*
 
 > **[Screenshot: the Axecleft's Tools group on the left toolbar]**
 
-Most tools are for the GM. Players can open **Crafting** from their character sheet (see [Crafting](Crafting)).
+Most tools are for the GM. Players see only **Crafting** in their Axecleft's Tools group, and only while the setting **Players may craft** is on (see [Crafting](Crafting)).
 
 ## First things to set up
 
