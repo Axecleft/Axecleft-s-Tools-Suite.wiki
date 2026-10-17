@@ -38,6 +38,8 @@ A **✔** means that part is covered. **✘ needs [module]; listed in chat** mea
 <a id="coins"></a>
 ## Coins
 
+> ** <img width="608" height="391" alt="image" src="https://github.com/user-attachments/assets/01ccc446-ccc9-4859-99c8-b74e38b95825" />**
+
 The SRD rolls copper, silver, gold and platinum. Here you choose how each is paid:
 
 - **Pay cp / sp / gp / pp as**: as rolled, or converted to another currency. That can be another standard coin or one of D35E's **custom currencies** (set up in D35E's Currency Configuration). Amounts convert by gp value. Anything that doesn't make a whole coin is paid as change in standard coins.
