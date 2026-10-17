@@ -6,7 +6,7 @@ Characters make items by the SRD rules: magic items with item creation feats, an
 
 Crafting comes with Armory, Curios and Traps. Each module adds its own tabs to the window. See [Crafting Tabs](Crafting-Tabs) for each tab.
 
-> **[Screenshot: the Crafting window]**
+> **<img width="1026" height="1002" alt="image" src="https://github.com/user-attachments/assets/f6753d77-b3b1-49ea-871c-dcf8e6ffdca3" />**
 
 ## The window
 
