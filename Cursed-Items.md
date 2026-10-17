@@ -4,6 +4,8 @@ Any random magic item can be cursed, following the SRD's *Cursed Items* rules: a
 
 ## How often
 
+> **<img width="604" height="329" alt="image" src="https://github.com/user-attachments/assets/b27cc07a-48fc-4918-bdcb-2e2926700270" />**
+
 Set in [Generation Settings](Generation-Settings#cursed-items). The SRD gives no frequency, so you choose:
 
 - **Flat rate**: one chance for every magic item (default **1%**).
