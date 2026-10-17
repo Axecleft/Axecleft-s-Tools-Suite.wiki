@@ -70,6 +70,8 @@ A line under the controls checks your spells as you type, and says what will be 
 
 ## GM only
 
+> **<img width="603" height="400" alt="image" src="https://github.com/user-attachments/assets/8fd72efc-470a-44cd-9dc7-48dbd3a5aff1" />**
+
 | Control | What it does |
 |---|---|
 | **Highest potion level** | SRD: 3rd. Raise it to let the GM make potions and tattoos of higher-level spells and powers here. Players' crafting always stays at 3rd. |
