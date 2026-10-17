@@ -4,7 +4,7 @@
 
 Make potions, scrolls, wands and spellbooks from any spell in your spell sources, and psionic tattoos, power stones and dorjes from your power sources. You can also make specific rings, rods, staffs and wondrous items, or roll random ones. Prices follow the SRD. Treasure starts unidentified.
 
-> **[Screenshot: the Curios tab]**
+> **<img width="596" height="1072" alt="image" src="https://github.com/user-attachments/assets/8962409c-1cf8-4a43-bcdb-50a92cdc6fbb" />**
 
 ## Make
 
