@@ -42,7 +42,7 @@ You can add your own curses and switch SRD ones off: see [Custom curses](#custom
 - The identified description includes a **Curse:** link to the curse's buff, so you can drag it onto a character. Players who identify the item will see that link too.
 - A cursed item that sheds light glows with an **eerie light**: sickly green, bruised violet, blood red, murky smoke, witch-light or corpse-light fog.
 
-> **[Screenshot: a cursed item sheet with the GM only box]**
+> **<img width="561" height="656" alt="image" src="https://github.com/user-attachments/assets/8c9740da-2933-473b-a3ca-4dd5c0843cbe" />**
 
 ## D35E's curse tick boxes
 
