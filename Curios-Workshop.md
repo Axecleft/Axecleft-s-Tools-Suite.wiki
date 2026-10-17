@@ -47,6 +47,8 @@ A line under the controls checks your spells as you type, and says what will be 
 
 ## Psionic items
 
+> **<img width="600" height="841" alt="image" src="https://github.com/user-attachments/assets/c6b143dd-bc7f-44b1-b2b1-9f2d43657c88" />**
+
 | Control | What it does |
 |---|---|
 | **Capacity** (cognizance crystal) | 1 to 17 power points, with its price. **Charged**: the crystal starts full. |
