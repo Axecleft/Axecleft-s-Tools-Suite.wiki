@@ -6,8 +6,8 @@ Characters make items by the SRD rules: magic items with item creation feats, an
 
 Crafting comes with Armory, Curios and Traps. Each module adds its own tabs to the window. See [Crafting Tabs](Crafting-Tabs) for each tab.
 
-> **<img width="1026" height="1002" alt="image" src="https://github.com/user-attachments/assets/f6753d77-b3b1-49ea-871c-dcf8e6ffdca3" />**
-> **<img width="614" height="431" alt="image" src="https://github.com/user-attachments/assets/d5c623e2-f6ae-46af-b7c0-381a59ae1d87" />**
+> **<img width="1026" height="1002" alt="image" src="https://github.com/user-attachments/assets/6c2e1414-68fd-47b9-8353-be2b3562cec2" />**
+> **<img width="614" height="431" alt="image" src="https://github.com/user-attachments/assets/d8db4da2-f630-4ee9-9451-2c0704f7181b" />**
 
 ## The window
 
@@ -70,7 +70,7 @@ For compendium items (specific magic arms, rings, rods, staffs, wondrous items),
 |---|---|---|
 | **Cost** | Supplies: ½ of the base price, plus XP 1/25 of it (SRD) | Raw materials: ⅓ of the price |
 | **Epic items** (price above 200,000 gp or caster level above 20) | XP: market price ÷ 100 + 10,000; epic scrolls: market price ÷ 25 + 1,000 (SRD) | — |
-| **Time** | 1 day per 1,000 gp of base price, 8 hours a day | Weeks: each week's check × DC in silver pieces (estimate shown taking 10) |
+| **Time** | 1 day per 1,000 gp of base price, 8 hours a day | Weeks: each week's check × DC in silver pieces (estimate shown taking 10). Trap kits can count it in another coin: see [Trap Kits](Trap-Kits#settings). |
 | **Epic time** | 1 day per 10,000 gp of base price (house rule) | — |
 
 Spells with a costly material component or an XP component add that cost.
