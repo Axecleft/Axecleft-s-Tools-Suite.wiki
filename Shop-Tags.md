@@ -16,6 +16,8 @@ Shop tags are ordinary D35E item tags, written as `Shop: Scroll`, `Shop: Book` a
 
 ## Tagging a compendium
 
+> **<img width="597" height="822" alt="image" src="https://github.com/user-attachments/assets/b5ce8d90-dd1b-4e0d-a5db-2000df7d07e1" />**
+
 1. **Compendium**: choose an Item compendium, and press **Scan**.
    - Suggestions come from item names and folder names: a folder called "Books" suggests Scroll and Book.
    - If the compendium isn't one of your item sources, a note says so, with a button to add it.
