@@ -4,6 +4,8 @@ Any random magic item can be cursed, following the SRD's *Cursed Items* rules: a
 
 ## How often
 
+> **<img width="596" height="329" alt="image" src="https://github.com/user-attachments/assets/2321ad54-5e97-4994-8818-7cabc2541c08" />**
+
 Set in [Generation Settings](Generation-Settings#cursed-items). The SRD gives no frequency, so you choose:
 
 - **Flat rate**: one chance for every magic item (default **1%**).
@@ -40,7 +42,7 @@ You can add your own curses and switch SRD ones off: see [Custom curses](#custom
 - The identified description includes a **Curse:** link to the curse's buff, so you can drag it onto a character. Players who identify the item will see that link too.
 - A cursed item that sheds light keeps **its own light** while it's unidentified or its curse is dormant, so the light doesn't give the curse away. Once **Curse Active** is ticked, it glows with an **eerie light** instead: sickly green, bruised violet, a slow blood-red throb, murky fog, pale witch-light or corpse-light fog. Unticking **Curse Active** brings its own light back.
 
-> **[Screenshot: a cursed item sheet with the GM only box]**
+> **<img width="563" height="661" alt="image" src="https://github.com/user-attachments/assets/d9746392-4e5e-4ab7-be94-dfb62e81d6ff" />**
 
 ## D35E's curse tick boxes
 
