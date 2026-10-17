@@ -97,6 +97,8 @@ Built-in shop types: General store, Adventurer's outfitter, Trading post, Blacks
 <a id="people-tab"></a>
 ## People tab
 
+> **<img width="601" height="695" alt="image" src="https://github.com/user-attachments/assets/f984efa5-1acf-46f8-b161-3093a1387ec1" />**
+
 **Names**: add your own names, one per line or separated by commas.
 - **Names for**: a race, or **Any race** (names used for every race).
 - Lists: **Male first names**, **Female first names**, **First names (either)**, **Surnames**, **Shop names (any shop)**.
