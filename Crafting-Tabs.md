@@ -21,12 +21,12 @@ Each module adds its own tabs. You only see the tabs of the modules you have act
 
 ## Magic arms and armor
 
-Add an enhancement bonus and special abilities to a masterwork weapon, armor, shield or ammunition (SRD). Magic supplies cost half the magic's base price in gp and 1/25 in XP; the masterwork item is the item cost.
+Add an enhancement bonus and special abilities to a masterwork weapon, armor, shield or ammunition (SRD), or upgrade a magic one (house rule, below). Magic supplies cost half the magic's base price in gp and 1/25 in XP; the masterwork item is the item cost.
 
 | Control | What it does |
 |---|---|
-| **Masterwork item** | Where the masterwork base comes from: **Buy it (pay the item cost)**, **From the crafter's inventory**, **From {name}'s inventory** (another character's), or **Make it first with Craft** (raw materials ⅓ of its price; the magic is added when the checks succeed). |
-| **Item** | With an inventory source: the masterwork item to enchant. |
+| **Masterwork or magic item** | Where the base comes from: **Buy it (pay the item cost)**, **From the crafter's inventory**, **From {name}'s inventory** (another character's), or **Make it first with Craft** (raw materials ⅓ of its price; the magic is added when the checks succeed). |
+| **Item** | With an inventory source: the masterwork or magic item to enchant. From a stack of arms or armor, one item is used. |
 | **Base item** | When buying or making it: the weapon, armor, shield or ammunition. |
 | **Material** | A special material, when buying or making it. |
 | **Enhancement** | +1 to +5, and **+6 to +20 (epic)** with **Epic** ticked. |
@@ -36,12 +36,23 @@ Add an enhancement bonus and special abilities to a masterwork weapon, armor, sh
 | **Sheds light** | **No** or **Yes**. SRD: the creator decides now; it can't be changed later. |
 | **Look** | The light's look: **From its abilities (or neutral)**, or a theme. |
 | **Intelligent** | Make it intelligent (SRD: caster level 15; it takes the crafter's alignment). Its mind, powers and any special purpose are rolled when the GM approves, and their price (from +1,000 gp) is added, so the gp, XP and time rise. |
-| **Pieces** | Ammunition: magic ammunition is made 50 at a time; fewer pieces cost proportionally less. |
+| **Pieces** | Ammunition: magic ammunition is made 50 at a time; fewer pieces cost proportionally less. With ammunition from the inventory, it's set to the stack's pieces (50 at most) and can't be changed. |
 
 - **Caster level**: at least 3 × the enhancement bonus, and each ability's own caster level.
 - **Custom abilities** (from Shared Data or your own enhancement items) are read from their description's construction line. See [How requirements are found](Crafting#how-requirements-are-found). Without one, the GM decides.
 - **Double weapons** count as two weapons for cost, time, XP and abilities (SRD). Enchant each head separately.
 - When it's done, the chosen item becomes the magic item.
+
+### Upgrading a magic item (house rule)
+
+The SRD only enchants masterwork items, but many tables let a crafter add to a magic one. Choose a magic weapon, armor, shield or ammunition from the inventory:
+
+- **Enhancement** is its new bonus. It can't go lower than it is.
+- **Abilities** are the ones to add. Its existing abilities stay: the magic already in it is locked in. A *+2 flaming longsword* can become a *+2 flaming flaming burst longsword* or a *+3 flaming frost longsword*, but not a *+3 frost longsword*.
+- The cost, XP and time are the **difference** between the new item's price and the old one's.
+- Only the **new** abilities' prerequisites are needed, and a caster level of at least 3 × the new bonus.
+- Its light was decided when it was made, so **Sheds light** isn't offered.
+- Only magic items the Armory made are listed (its forge, generators or crafting), since their magic can be read back. Cursed and intelligent items aren't listed.
 
 ## Specific magic arms
 
