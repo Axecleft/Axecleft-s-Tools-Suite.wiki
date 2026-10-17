@@ -4,7 +4,7 @@
 
 Make weapons, armor, shields and ammunition by hand. Any choice can be **Random**: random parts are rolled on the SRD tables for the grade you pick. Prices follow the SRD. Magic items start unidentified unless you tick **Identified**.
 
-> **[Screenshot: the Forge tab]**
+> **<img width="603" height="1004" alt="image" src="https://github.com/user-attachments/assets/49cb92a4-a53f-4833-8ab6-a2813ea42136" />**
 
 ## The item
 
