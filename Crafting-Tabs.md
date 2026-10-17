@@ -21,7 +21,7 @@ Each module adds its own tabs. You only see the tabs of the modules you have act
 
 ## Magic arms and armor
 
-Add an enhancement bonus and special abilities to a masterwork weapon, armor, shield or ammunition (SRD), or upgrade a magic one (house rule, below). Magic supplies cost half the magic's base price in gp and 1/25 in XP; the masterwork item is the item cost.
+Add an enhancement bonus and special abilities to a masterwork weapon, armor, shield or ammunition (SRD), or upgrade a magic one (below). Magic supplies cost half the magic's base price in gp and 1/25 in XP; the masterwork item is the item cost.
 
 | Control | What it does |
 |---|---|
@@ -43,14 +43,15 @@ Add an enhancement bonus and special abilities to a masterwork weapon, armor, sh
 - **Double weapons** count as two weapons for cost, time, XP and abilities (SRD). Enchant each head separately.
 - When it's done, the chosen item becomes the magic item.
 
-### Upgrading a magic item (house rule)
+### Upgrading a magic item
 
-The SRD only enchants masterwork items, but many tables let a crafter add to a magic one. Choose a magic weapon, armor, shield or ammunition from the inventory:
+The DMG's **Adding New Abilities** rule (p. 288) lets a crafter add to a magic item. Choose a magic weapon, armor, shield or ammunition from the inventory:
 
 - **Enhancement** is its new bonus. It can't go lower than it is.
 - **Abilities** are the ones to add. Its existing abilities stay: the magic already in it is locked in. A *+2 flaming longsword* can become a *+2 flaming flaming burst longsword* or a *+3 flaming frost longsword*, but not a *+3 frost longsword*.
 - The cost, XP and time are the **difference** between the new item's price and the old one's.
-- Only the **new** abilities' prerequisites are needed, and a caster level of at least 3 × the new bonus.
+- It needs **every prerequisite of the new item**, old abilities included, as if it were made from scratch: the crafter works with the magic already in it without harming it. That includes a caster level of at least 3 × the new bonus.
+- The DMG's 50% surcharge for items that take a body slot isn't applied to arms and armor: raising a bonus or adding an ability is the same kind of magic.
 - Its light was decided when it was made, so **Sheds light** isn't offered.
 - Only magic items the Armory made are listed (its forge, generators or crafting), since their magic can be read back. Cursed and intelligent items aren't listed.
 
