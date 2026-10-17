@@ -6,7 +6,7 @@ Create a new poison or disease. Each one is made as two D35E items:
 - an **attack** item, which rolls the save and applies the effects;
 - a **consumable** item, the vial or dose a character carries, uses and buys.
 
-> **[Screenshot: the Poison & Disease Creator]**
+> **<img width="973" height="952" alt="image" src="https://github.com/user-attachments/assets/ed1f0366-fd21-4a10-ad47-4640c5a9dff8" />**
 
 ## The form
 
