@@ -2,7 +2,7 @@
 
 Open it from **Axecleft's Tools → Treasure Generator** on the left toolbar, or the **Treasure** button at the top of the **Items** sidebar.
 
-> **<img width="605" height="772" alt="image" src="https://github.com/user-attachments/assets/fd266bbd-a121-4b38-9c99-9d584e62c43b" />**
+> **<img width="999" height="713" alt="image" src="https://github.com/user-attachments/assets/9c18e923-18f8-4b33-9628-8f200a2acf70" />**
 
 ## Tabs
 
