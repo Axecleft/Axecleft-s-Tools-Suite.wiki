@@ -4,7 +4,7 @@
 
 Sort your compendium items into the shops that sell them. An item is already sold by the shops that stock its own kind (a magic tome is a wondrous item, so magic shops sell it). A **Shop tag** lets other shops sell it too: tag the tome *Scroll* and scribes stock it, tag it *Book* and booksellers do.
 
-> **[Screenshot: the Shop Tags tab]**
+> **<img width="599" height="535" alt="image" src="https://github.com/user-attachments/assets/38eb2460-4af8-42ff-8db7-f6a3ae13c2a2" />**
 
 ## How Shop tags work
 
