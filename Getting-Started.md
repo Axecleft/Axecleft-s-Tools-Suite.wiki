@@ -46,7 +46,7 @@ All the tools are in the **Axecleft's Tools** group on Foundry's left toolbar, n
 
 The Treasure Generator also has a **Treasure** button at the top of the **Items** sidebar.
 
-> **[Screenshot: the Axecleft's Tools group on the left toolbar]**
+> **[<img width="460" height="412" alt="image" src="https://github.com/user-attachments/assets/fdf98582-71b7-4a44-8bbc-c5253b7fcb3e" />]**
 
 Most tools are for the GM. Players see only **Crafting** in their Axecleft's Tools group, and only while the setting **Players may craft** is on (see [Crafting](Crafting)).
 
