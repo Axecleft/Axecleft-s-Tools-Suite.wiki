@@ -72,6 +72,8 @@ Specific magic weapons, armor, shields and ammunition (*Flame Tongue*, *Celestia
 
 ## Arms and armor (Craft)
 
+> **<img width="621" height="705" alt="image" src="https://github.com/user-attachments/assets/e3095fb9-45ba-4ac7-933c-5559bb2a78fd" />**
+
 Mundane weapons, armor, shields and ammunition made with Craft (SRD).
 
 | Control | What it does |
