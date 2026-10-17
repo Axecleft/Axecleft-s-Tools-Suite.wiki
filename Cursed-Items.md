@@ -4,8 +4,6 @@ Any random magic item can be cursed, following the SRD's *Cursed Items* rules: a
 
 ## How often
 
-> **<img width="604" height="329" alt="image" src="https://github.com/user-attachments/assets/b27cc07a-48fc-4918-bdcb-2e2926700270" />**
-
 Set in [Generation Settings](Generation-Settings#cursed-items). The SRD gives no frequency, so you choose:
 
 - **Flat rate**: one chance for every magic item (default **1%**).
@@ -40,9 +38,9 @@ You can add your own curses and switch SRD ones off: see [Custom curses](#custom
 - The item sheet shows the curse in a red **GM only** box at the top, with a link to its buff.
 - The chat card summary says **CURSED: …**. Treasure chat cards are whispered to the GM.
 - The identified description includes a **Curse:** link to the curse's buff, so you can drag it onto a character. Players who identify the item will see that link too.
-- A cursed item that sheds light glows with an **eerie light**: sickly green, bruised violet, blood red, murky smoke, witch-light or corpse-light fog.
+- A cursed item that sheds light keeps **its own light** while it's unidentified or its curse is dormant, so the light doesn't give the curse away. Once **Curse Active** is ticked, it glows with an **eerie light** instead: sickly green, bruised violet, a slow blood-red throb, murky fog, pale witch-light or corpse-light fog. Unticking **Curse Active** brings its own light back.
 
-> **<img width="561" height="656" alt="image" src="https://github.com/user-attachments/assets/8c9740da-2933-473b-a3ca-4dd5c0843cbe" />**
+> **[Screenshot: a cursed item sheet with the GM only box]**
 
 ## D35E's curse tick boxes
 
