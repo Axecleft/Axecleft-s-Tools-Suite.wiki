@@ -15,7 +15,7 @@ Each module adds its own tabs. You only see the tabs of the modules you have act
 | [Crystals, psicrowns](#crystals-psicrowns) | Curios | Craft Cognizance Crystal, Craft Psicrown |
 | [Trap kits](#trap-kits) | Traps | Craft (trapmaking) |
 
-> **[Screenshot: the Crafting window's tabs]**
+> **<img width="610" height="248" alt="image" src="https://github.com/user-attachments/assets/7aedf4bf-e8b1-4044-b8dc-bda438a35991" />**
 
 ---
 
@@ -57,6 +57,8 @@ The DMG's **Adding New Abilities** rule (p. 288) lets a crafter add to a magic i
 
 ## Specific magic arms
 
+> **<img width="624" height="772" alt="image" src="https://github.com/user-attachments/assets/ad98ed50-c795-48a4-a54c-8784f69ac629" />**
+
 Specific magic weapons, armor, shields and ammunition (*Flame Tongue*, *Celestial Armor*…) from your item compendiums.
 
 | Control | What it does |
@@ -69,6 +71,8 @@ Specific magic weapons, armor, shields and ammunition (*Flame Tongue*, *Celestia
 - The tab's help section, **How requirements are found**, explains how to make your own items craftable. See [Crafting](Crafting#how-requirements-are-found).
 
 ## Arms and armor (Craft)
+
+> **<img width="621" height="705" alt="image" src="https://github.com/user-attachments/assets/74793b01-f562-4fdd-93a2-6d6b27d8cbf3" />**
 
 Mundane weapons, armor, shields and ammunition made with Craft (SRD).
 
@@ -86,6 +90,9 @@ Mundane weapons, armor, shields and ammunition made with Craft (SRD).
 ---
 
 ## Scrolls, potions, wands
+
+> **<img width="622" height="790" alt="image" src="https://github.com/user-attachments/assets/523fd2b4-eb26-4824-bf75-e61d830ac239" />**
+> **<img width="616" height="486" alt="image" src="https://github.com/user-attachments/assets/7855a84d-a90e-40c2-9435-e1ebc94befb7" />**
 
 Scrolls, potions and wands, and (while Psionics is on) power stones, psionic tattoos and dorjes (SRD). Supplies cost ½ of the base price and the XP 1/25 of it.
 
@@ -105,6 +112,8 @@ Scrolls, potions and wands, and (while Psionics is on) power stones, psionic tat
 
 ## Rings, rods, staffs, wondrous
 
+>**<img width="621" height="891" alt="image" src="https://github.com/user-attachments/assets/08f0e25b-2c0b-4485-852f-511a28965d97" />**
+
 Rings, rods, staffs and wondrous items (and psionic universal items) from your item compendiums (SRD). The base price is the market price; supplies cost half of it, and the XP is 1/25.
 
 | Control | What it does |
@@ -118,6 +127,8 @@ Rings, rods, staffs and wondrous items (and psionic universal items) from your i
 
 ## Alchemical items
 
+> **<img width="624" height="688" alt="image" src="https://github.com/user-attachments/assets/c42ce538-9be8-4ef5-8ac4-46f4866aa78c" />**
+
 Craft (alchemy) by the SRD: raw materials cost ⅓ of the price; one check against the item's DC.
 
 | Control | What it does |
@@ -130,6 +141,8 @@ Craft (alchemy) by the SRD: raw materials cost ⅓ of the price; one check again
 - Only a spellcaster can use Craft (alchemy). An alchemist's lab gives +2.
 
 ## Crystals, psicrowns
+
+>**<img width="620" height="737" alt="image" src="https://github.com/user-attachments/assets/8173e890-74a9-47ef-ad6f-9020dc5733fb" />**
 
 Only while Psionics is on (Treasure Generator → [Generation Settings](Generation-Settings)). Supplies cost ½ of the price and the XP 1/25 of it.
 
