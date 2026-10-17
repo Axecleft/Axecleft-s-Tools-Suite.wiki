@@ -43,6 +43,9 @@ You can add your own curses and switch SRD ones off: see [Custom curses](#custom
 - A cursed item that sheds light keeps **its own light** while it's unidentified or its curse is dormant, so the light doesn't give the curse away. Once **Curse Active** is ticked, it glows with an **eerie light** instead: sickly green, bruised violet, a slow blood-red throb, murky fog, pale witch-light or corpse-light fog. Unticking **Curse Active** brings its own light back.
 
 > **<img width="563" height="661" alt="image" src="https://github.com/user-attachments/assets/d9746392-4e5e-4ab7-be94-dfb62e81d6ff" />**
+
+Shed Light is different when Identified or unidentified
+
 > **<img width="344" height="748" alt="Cursed weapon" src="https://github.com/user-attachments/assets/6b0c7bfe-5772-4172-9112-fdc7047e7f38" />**
 
 ## D35E's curse tick boxes
