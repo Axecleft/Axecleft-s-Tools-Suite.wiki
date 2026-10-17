@@ -15,7 +15,7 @@ Each module adds its own tabs. You only see the tabs of the modules you have act
 | [Crystals, psicrowns](#crystals-psicrowns) | Curios | Craft Cognizance Crystal, Craft Psicrown |
 | [Trap kits](#trap-kits) | Traps | Craft (trapmaking) |
 
-> **<img width="610" height="248" alt="image" src="https://github.com/user-attachments/assets/23923912-35bc-40b2-8837-30194b744e9b" />**
+> **[Screenshot: the Crafting window's tabs]**
 
 ---
 
@@ -57,8 +57,6 @@ The DMG's **Adding New Abilities** rule (p. 288) lets a crafter add to a magic i
 
 ## Specific magic arms
 
-> **<img width="624" height="772" alt="image" src="https://github.com/user-attachments/assets/4e2659f5-6605-4bc0-af37-ba4edeebed5f" />**
-
 Specific magic weapons, armor, shields and ammunition (*Flame Tongue*, *Celestial Armor*…) from your item compendiums.
 
 | Control | What it does |
@@ -71,8 +69,6 @@ Specific magic weapons, armor, shields and ammunition (*Flame Tongue*, *Celestia
 - The tab's help section, **How requirements are found**, explains how to make your own items craftable. See [Crafting](Crafting#how-requirements-are-found).
 
 ## Arms and armor (Craft)
-
-> **<img width="621" height="705" alt="image" src="https://github.com/user-attachments/assets/e3095fb9-45ba-4ac7-933c-5559bb2a78fd" />**
 
 Mundane weapons, armor, shields and ammunition made with Craft (SRD).
 
@@ -91,9 +87,6 @@ Mundane weapons, armor, shields and ammunition made with Craft (SRD).
 
 ## Scrolls, potions, wands
 
-> **<img width="622" height="790" alt="image" src="https://github.com/user-attachments/assets/d730e2d8-e910-4a6c-850e-9a48a4101325" />**
-> **<img width="616" height="486" alt="image" src="https://github.com/user-attachments/assets/2bf5547d-55c9-4db8-9da8-cfad663b3745" />**
-
 Scrolls, potions and wands, and (while Psionics is on) power stones, psionic tattoos and dorjes (SRD). Supplies cost ½ of the base price and the XP 1/25 of it.
 
 | Control | What it does |
@@ -107,11 +100,10 @@ Scrolls, potions and wands, and (while Psionics is on) power stones, psionic tat
 - **Metamagic**: add `+empower`, `+enlarge`, `+extend`, `+heighten N`, `+maximize`, `+quicken`, `+silent`, `+still` or `+widen` after the spell. Each raises its effective level (price and minimum caster level), and the crafter needs the feat.
 - **Level limits**: potions stay at 3rd level, wands at 4th and scrolls at 9th, counting the metamagic. The GM's higher limits on the Curios tab don't apply to crafting.
 - **Epic**: past 9th level or caster level 20 the item is epic. Scrolls go up to 19th level and caster level 30 (Scribe Epic Scroll). Potions and wands keep their level limit but can go past caster level 20.
+- The **spell picker** under the Spells box lists every spell by level, with a caster level box and metamagic checkboxes, and adds the spell to the box. It only offers spells the item can hold, counting the metamagic. See [the spell picker](Curios-Workshop#the-spell-picker).
 - Each spell must be provided every day of work. See [Spells](Crafting#spells).
 
 ## Rings, rods, staffs, wondrous
-
-> **<img width="621" height="891" alt="image" src="https://github.com/user-attachments/assets/5a2f7a1f-1b71-45a8-af11-68e7e1ad2bf9" />**
 
 Rings, rods, staffs and wondrous items (and psionic universal items) from your item compendiums (SRD). The base price is the market price; supplies cost half of it, and the XP is 1/25.
 
@@ -126,8 +118,6 @@ Rings, rods, staffs and wondrous items (and psionic universal items) from your i
 
 ## Alchemical items
 
-> **<img width="624" height="688" alt="image" src="https://github.com/user-attachments/assets/6d0c24c5-0c05-40e8-b74d-bc002b53362c" />**
-
 Craft (alchemy) by the SRD: raw materials cost ⅓ of the price; one check against the item's DC.
 
 | Control | What it does |
@@ -140,8 +130,6 @@ Craft (alchemy) by the SRD: raw materials cost ⅓ of the price; one check again
 - Only a spellcaster can use Craft (alchemy). An alchemist's lab gives +2.
 
 ## Crystals, psicrowns
-
-> **<img width="620" height="737" alt="image" src="https://github.com/user-attachments/assets/01a89a10-544f-4083-934e-e19108f5fe52" />**
 
 Only while Psionics is on (Treasure Generator → [Generation Settings](Generation-Settings)). Supplies cost ½ of the price and the XP 1/25 of it.
 
@@ -167,7 +155,7 @@ Craft (trapmaking) by the SRD: mechanical traps only. The result is a **Trap Kit
 | **Trap** | A mechanical trap actor, listed as "CR {cr}: {name}". Grouped by source: **This world** (trap actors in the Actors sidebar you can see, except placed traps) and each compendium set in **Trap kits: compendiums for crafting**. |
 
 - Raw materials cost ⅓ of the trap's price. Poisons in it are bought at full price (×20 with an automatic reset).
-- Each week's progress is a check (check × DC in silver pieces).
+- Each week's progress is a check: check × DC in silver pieces (SRD), or the coin set in the **Trap kits: crafting progress** setting (copper, gold or platinum pieces). See [Trap Kits](Trap-Kits#settings).
 - The trap needs a price: add "Market Price - 1,000 gp" (its SRD price) to its notes if it has none.
 - Magic traps can't be crafted; they come from spellcasting.
 - Traps from the [Random Trap Generator](Random-Trap-Generator) are in the GM's world. To let a player craft one, the GM shows it to them (Observer permission).
