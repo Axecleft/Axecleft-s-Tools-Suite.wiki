@@ -6,7 +6,7 @@ Create, stock and restock D35E merchants. A merchant is an actor on D35E's merch
 
 The window has five tabs: **Merchant**, **Shop Types**, **People**, **Item Sources** and **Shop Tags**.
 
-> **[Screenshot: the Merchant tab]**
+> **<img width="1004" height="982" alt="image" src="https://github.com/user-attachments/assets/2ce6e875-666f-41b8-83cd-452722d8bc28" />**
 
 ## Merchant tab
 
