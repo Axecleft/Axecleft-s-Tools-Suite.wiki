@@ -82,6 +82,8 @@ Press **Generate Merchant**.
 <a id="shop-types-tab"></a>
 ## Shop Types tab
 
+> **<img width="603" height="860" alt="image" src="https://github.com/user-attachments/assets/e65118e3-ecfb-4ad6-8d88-45d99c4697d9" />**
+
 Make your own shop types.
 - **New shop type** or **Edit**: name it, for example *Dragon-bone carver*, and pick a type to **Start from**.
 - **What it sells**: each category's number is its share of the stock (0 or blank: never sold).
