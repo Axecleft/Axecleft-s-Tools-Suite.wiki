@@ -161,6 +161,8 @@ Only while Psionics is on (Treasure Generator → [Generation Settings](Generati
 
 ## Trap kits
 
+> **<img width="614" height="685" alt="image" src="https://github.com/user-attachments/assets/28b0dcba-3075-4bdf-a6b4-89e4929b8ba5" />**
+
 Craft (trapmaking) by the SRD: mechanical traps only. The result is a **Trap Kit** item that the character can set somewhere. See [Trap Kits](Trap-Kits).
 
 | Control | What it does |
