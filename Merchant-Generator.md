@@ -113,6 +113,8 @@ Built-in shop types: General store, Adventurer's outfitter, Trading post, Blacks
 
 ## Item Sources tab
 
+> **<img width="600" height="657" alt="image" src="https://github.com/user-attachments/assets/516ecd08-837b-4c62-9057-3e22afff5ac5" />**
+
 Besides the SRD lists and Axecleft's modules, merchants (and treasure, where no module covers a category) draw items from your **Item compendiums**. Each item is sorted by its own data:
 - standard, masterwork or magic weapons, armor and shields;
 - ammunition, gear and alchemical items;
