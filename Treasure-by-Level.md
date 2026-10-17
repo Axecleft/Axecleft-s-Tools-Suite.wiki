@@ -23,6 +23,7 @@ How many times to roll the table **for each target** (1 to 10). With **Selected 
 ## Sources
 
 A small table shows which module makes each part of the treasure:
+> **<img width="605" height="143" alt="image" src="https://github.com/user-attachments/assets/a8764ecb-0843-4999-9bcc-12b0e01bc5f1" />**
 
 | Part | Made by |
 |---|---|
