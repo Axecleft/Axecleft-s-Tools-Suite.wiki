@@ -2,7 +2,7 @@
 
 Rolls the SRD **Treasure** table for an encounter level: coins, goods (gems and art objects) and items (mundane, minor, medium and major magic items). Each part is made by the module that supplies it; anything without its module is listed in the chat card for you to handle.
 
-> **[Screenshot: the Treasure by Level tab]**
+> **<img width="602" height="781" alt="image" src="https://github.com/user-attachments/assets/db5d1109-b2c4-452b-80e9-2856290c0ff0" />**
 
 ## Encounter Level
 
