@@ -8,7 +8,7 @@ Items go into that token's inventory with their value already rolled, and coins 
 - An **unlinked** token keeps its loot on that one creature.
 - A **linked** token's loot goes on its actor.
 
-> **<img width="1921" height="855" alt="image" src="https://github.com/user-attachments/assets/7d639f94-3b8c-4ab9-a685-4e173485b0b4" />**
+> **<img width="985" height="842" alt="image" src="https://github.com/user-attachments/assets/86e6352d-4ca6-404f-b7c7-0ff61f301662" />**
 
 ## Selected tokens
 
