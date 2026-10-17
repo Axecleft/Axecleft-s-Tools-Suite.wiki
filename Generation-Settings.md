@@ -33,6 +33,8 @@ Each cell has a tick box (on or off) and a percentage. These are the defaults:
 
 > **Foundry 11:** the Intelligent column and options are hidden, because D35E 2.4.3 doesn't support intelligent items.
 
+> **<img width="606" height="713" alt="image" src="https://github.com/user-attachments/assets/44fef60c-45f1-4b7e-a80d-72755fc99c0c" />**
+
 **Special purposes (intelligent items):**
 - **Intelligent items can have a special purpose**: turns special purposes on.
 - **always with greater powers**: the most capable items, those with greater powers, always have one.
