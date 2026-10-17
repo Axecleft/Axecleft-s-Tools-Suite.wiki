@@ -32,7 +32,7 @@ Buttons:
 
 Choose a trap's values yourself. **Customize: {trap} (CR {cr})** opens for the trap you picked, or, on **Random**, a random trap that isn't an SRD sample trap.
 
-> **[Screenshot: the Customize window]**
+> **<img width="618" height="637" alt="image" src="https://github.com/user-attachments/assets/b8728088-d297-4c9b-9a0c-7aa7e993a6a6" />**
 
 ### Ordinary traps
 
