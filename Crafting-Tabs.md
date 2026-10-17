@@ -91,6 +91,9 @@ Mundane weapons, armor, shields and ammunition made with Craft (SRD).
 
 ## Scrolls, potions, wands
 
+> **<img width="622" height="790" alt="image" src="https://github.com/user-attachments/assets/d730e2d8-e910-4a6c-850e-9a48a4101325" />**
+> **<img width="616" height="486" alt="image" src="https://github.com/user-attachments/assets/2bf5547d-55c9-4db8-9da8-cfad663b3745" />**
+
 Scrolls, potions and wands, and (while Psionics is on) power stones, psionic tattoos and dorjes (SRD). Supplies cost ½ of the base price and the XP 1/25 of it.
 
 | Control | What it does |
