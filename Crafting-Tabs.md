@@ -15,7 +15,7 @@ Each module adds its own tabs. You only see the tabs of the modules you have act
 | [Crystals, psicrowns](#crystals-psicrowns) | Curios | Craft Cognizance Crystal, Craft Psicrown |
 | [Trap kits](#trap-kits) | Traps | Craft (trapmaking) |
 
-> **[Screenshot: the Crafting window's tabs]**
+> **<img width="610" height="248" alt="image" src="https://github.com/user-attachments/assets/23923912-35bc-40b2-8837-30194b744e9b" />**
 
 ---
 
