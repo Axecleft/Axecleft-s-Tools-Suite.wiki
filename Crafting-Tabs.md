@@ -57,6 +57,8 @@ The DMG's **Adding New Abilities** rule (p. 288) lets a crafter add to a magic i
 
 ## Specific magic arms
 
+> **<img width="624" height="772" alt="image" src="https://github.com/user-attachments/assets/4e2659f5-6605-4bc0-af37-ba4edeebed5f" />**
+
 Specific magic weapons, armor, shields and ammunition (*Flame Tongue*, *Celestial Armor*…) from your item compendiums.
 
 | Control | What it does |
