@@ -34,9 +34,8 @@ Every tab that makes treasure ends with the **Put items in** box, which decides 
 - Items given to an actor or token go straight into its inventory with their true value already rolled, ready for a loot sheet. Coins go into its purse. An unlinked token keeps its loot on that one creature.
 - Items sent to the Items sidebar or the chat card start **unappraised**. Their true value is rolled when they're dropped onto a character.
 
-> **<img width="291" height="405" alt="image" src="https://github.com/user-attachments/assets/4dd00f99-deab-485f-bbe3-61558d228082" />
-<img width="1520" height="1034" alt="image" src="https://github.com/user-attachments/assets/c62b5e98-8067-449d-bead-acfb80eb3304" />
-**
+> **<img width="291" height="405" alt="image" src="https://github.com/user-attachments/assets/4dd00f99-deab-485f-bbe3-61558d228082" />**
+> **<img width="1520" height="1034" alt="image" src="https://github.com/user-attachments/assets/c62b5e98-8067-449d-bead-acfb80eb3304" />**
 
 ## Generate and the chat card
 
