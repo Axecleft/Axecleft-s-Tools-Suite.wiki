@@ -2,7 +2,7 @@
 
 Your own entries for Axecleft's modules live in a journal named **Axecleft's Treasure Lists**: custom gems, art objects, materials, curses, price corrections, and the built-in entries you've switched off. Each list is a page with a table. Edit the tables in the journal directly, or use the Treasure Generator's **Lists** tab.
 
-> **[Screenshot: the Axecleft's Treasure Lists journal]**
+> **<img width="964" height="805" alt="image" src="https://github.com/user-attachments/assets/357aa51d-aae2-4ce5-af94-2646a7da8357" />**
 
 ## The pages
 
@@ -56,7 +56,7 @@ Built-in entries that should never be used, one page per module. **List** is the
 
 **Where:** Treasure Generator → **Lists** tab.
 
-> **[Screenshot: the Lists tab]**
+> **<img width="595" height="1062" alt="image" src="https://github.com/user-attachments/assets/3c60ee04-825a-4a85-872b-b269ce484531" />**
 
 - **List**: pick a list. It shows how many entries you've added and how many built-ins you've switched off.
 - **Add to List**: a form with that list's columns. Fill it in and press **Add to [list]**.
