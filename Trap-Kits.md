@@ -31,7 +31,7 @@ Setting takes 1 minute per CR. The card shows the time, but game time isn't adva
 
 ## Recovering a trap
 
-With **Trap kits: placed traps can be recovered** on, an active trap can be packed back into a kit.
+With **Trap kits: placed traps can be recovered** on, an active mechanical trap can be packed back into a kit. Magic traps can't: they're disabled with Disable Device instead, and My Traps doesn't offer recovery for them.
 
 - It takes 1 minute per CR and a **Disable Device** check against the trap's Disable Device DC + 5. Disable Device is trained only.
 - **Success**: the trap goes back into a kit in the character's inventory.
@@ -40,6 +40,10 @@ With **Trap kits: placed traps can be recovered** on, an active trap can be pack
 - **Failed by more than 10**: the trap is **triggered** on the character. The GM gets a **Trap triggered** card with its attacks and a button, **Target {who} and open the trap**, to resolve it.
 
 Players recover a trap from [My Traps](#my-traps). With **Trap kits: GM approves** on, the GM approves the attempt first.
+
+## Traps the GM places by hand
+
+A trap the GM drags onto a scene from the Actors sidebar or a compendium is a placed trap too, with the same controls: its status on the token HUD and in Placed Traps, the eye for which players know about it, and recovery into a kit for mechanical traps. Trap tokens already on a scene are picked up when the GM opens the scene. Players only see one in My Traps once the GM marks them as knowing about it.
 
 ## Trap status
 
@@ -90,3 +94,4 @@ In **Configure Settings → Axecleft's Traps, Poisons, and Diseases**.
 | **Trap kits: who sees a placed trap** | GM only, plus a marker for the player who set it | **GM only**: a hidden token. **Everyone**: a visible token (the GM decides whether creatures spot it). **GM only, plus a marker**: a hidden token, and the player who set it sees a marker they can share (My Traps). |
 | **Trap kits: placed traps can be recovered** | On | Off: once placed, a trap stays until triggered or disabled. |
 | **Trap kits: compendiums for crafting** | Blank | Actor compendiums whose mechanical traps can be crafted as kits, separated by commas (for example `traps-and-poisons.traps`). Blank: every compendium with trap actors. |
+| **Trap kits: crafting progress** | Silver pieces (SRD) | The coin each week's Craft (trapmaking) progress is counted in: the check × the DC in **Copper pieces** (10 times slower), **Silver pieces** (SRD), **Gold pieces** (10 times faster) or **Platinum pieces** (100 times faster). The SRD's silver makes costly traps take years: a Wide-Mouth Spiked Pit Trap (7,200 gp, DC 25) takes 288 weeks for a crafter whose check is 10. |

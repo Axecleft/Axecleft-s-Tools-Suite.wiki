@@ -48,7 +48,9 @@ The Treasure Generator also has a **Treasure** button at the top of the **Items*
 
 > **<img width="460" height="412" alt="image" src="https://github.com/user-attachments/assets/fdf98582-71b7-4a44-8bbc-c5253b7fcb3e" />**
 
-Most tools are for the GM. Players see only **Crafting** in their Axecleft's Tools group, and only while the setting **Players may craft** is on (see [Crafting](Crafting)).
+Most tools are for the GM. Players see **Crafting** in their Axecleft's Tools group while the setting **Players may craft** is on (see [Crafting](Crafting)), **My Traps** (with Traps, Poisons, and Diseases), and **User Guide**.
+
+The last button, **User Guide**, opens this wiki in your web browser.
 
 ## First things to set up
 

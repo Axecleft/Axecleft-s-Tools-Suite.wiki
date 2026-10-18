@@ -27,12 +27,32 @@ Choose what to make. The rest of the tab changes to fit.
 
 | Control | What it does |
 |---|---|
-| **Spells** (or **Powers**) | One per line. Add **@** and a caster level to raise it: `Fireball @10`. Names can be in your world's language. |
+| **Spells** (or **Powers**) | One per line. Add **@** and a caster level to raise it, and **+** for metamagic: `Fireball @10 +empower`. Names can be in your world's language. Or use the spell picker below. |
 | **Scroll type** | **Arcane if the spell is arcane, else divine**, **Arcane**, or **Divine**. |
 | **Caster level** | Blank: the lowest caster level that can cast it. A higher caster level raises the price, as the SRD's formula does. |
 | **SRD limits** | **Ignore them (GM)**: allows any spell level, area spells in potions, and personal spells. For your own house-ruled items. |
 
 A line under the controls checks your spells as you type, and says what will be made or what's wrong.
+
+Metamagic words: `+empower`, `+enlarge`, `+extend`, `+heighten N` (to level N), `+maximize`, `+quicken`, `+silent`, `+still`, `+widen`. Each raises the spell's effective level, and so the item's price and its minimum caster level. The item's level limits count the metamagic.
+
+### The spell picker
+
+> **[Screenshot: the spell picker]**
+
+| Control | What it does |
+|---|---|
+| **Search** | Narrows the list as you type. |
+| List | Where the levels come from: the item's own rule (**Lowest level (SRD prices)**, **By the scroll type** for scrolls, **The spellbook class** for spellbooks), **Arcane**, **Divine**, or one class. |
+| Groups | Every spell in your Spell sources (powers for psionic items), by level. Click a level to open or close it, and click a spell to choose it. Only spells the item can hold are listed: potions up to 3rd level with no personal or area spells, wands up to 4th, and so on (all of them with **SRD limits: Ignore them**). |
+| **Caster level** | For the chosen spell. Its minimum is shown; blank uses the minimum. |
+| **Metamagic** | Tick the feats to apply. **Heighten to** takes the level. |
+| **Add to item** | Puts the spell in the **Spells** box as a line (`Fireball @12 +empower`). A potion, wand or one-spell scroll holds one spell, so adding replaces it; scrolls with several spells and spellbooks add a line. |
+| **In the item** | The spells in the box, each with ✕ to remove it. |
+
+The picker and the box work together: what you add appears in the box, and what you type appears in the list.
+
+For a spellbook, choosing a class in the list also sets **Spellbook class**, so the spells go into that class's spellbook. Typing another class in **Spellbook class** sets the list back to **The spellbook class**.
 
 ## Spellbooks
 

@@ -65,5 +65,6 @@ Shipped by Armory, Curios and Traps. See [Crafting](Crafting#settings) for detai
 | **Trap kits: who sees a placed trap** | GM only, plus a marker for the player who set it |
 | **Trap kits: placed traps can be recovered** | On |
 | **Trap kits: compendiums for crafting** | Blank (every compendium with trap actors) |
+| **Trap kits: crafting progress** | Silver pieces (SRD) |
 
 See [Trap Kits](Trap-Kits#settings) for details.
