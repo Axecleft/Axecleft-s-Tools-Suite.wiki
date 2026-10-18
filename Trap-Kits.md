@@ -53,7 +53,7 @@ Each placed trap is **Active**, **Disabled** or **Triggered**.
 
 **Where:** **Axecleft's Tools → My Traps**. Players and GM.
 
-> **[Screenshot: My Traps]**
+> **<img width="516" height="360" alt="image" src="https://github.com/user-attachments/assets/53399c3a-88e3-4419-8842-4516d5f4aef5" />**
 
 ### For players
 
