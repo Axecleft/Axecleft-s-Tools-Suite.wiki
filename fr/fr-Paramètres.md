@@ -34,6 +34,7 @@ Fournis par l'Armurerie, les Curiosités et les Pièges. Voir [Artisanat](fr-Art
 | Paramètre | Par défaut | Effet |
 |---|---|---|
 | **Part psionique des armes et armures magiques (%)** | 10 | Règle maison, tant que Psioniques est activé (Générateur de trésors → Réglages de génération) : cette part des armes, armures et boucliers magiques aléatoires qui reçoivent des propriétés spéciales les tire sur les tables de propriétés psioniques du SRD. 0 = aucune. |
+| **Part de matériaux spéciaux des armes magiques aléatoires (%)** | 5 | Cette part des armes, munitions, armures et boucliers magiques aléatoires est faite d'un matériau spécial qui leur convient (adamantium, fer froid, argent alchimique, ébénite, mithral, peau de dragon), au prix du SRD. Les règles de base donnent 96–100 sur d% (5 %). 0 = aucun. |
 
 ## Curiosités d'Axecleft
 
@@ -55,6 +56,10 @@ Fournis par l'Armurerie, les Curiosités et les Pièges. Voir [Artisanat](fr-Art
 |---|---|---|
 | **Variations de taille et de qualité des gemmes** | Activé | Les gemmes aléatoires utilisent les tailles (Minuscule à Énorme) et qualités (Défectueux à Exceptionnel) maison. Désactivé : des gemmes simples à la valeur du SRD. Le générateur a la même case pour des changements ponctuels. |
 | **Variations de qualité de l'art et des bijoux** | Activé | L'art et les bijoux aléatoires utilisent les factures maison (Camelote à Chef-d'œuvre). Désactivé : les valeurs simples du SRD. |
+| **Pièces toutes faites dans l'art aléatoire (%)** | 5 | La fréquence à laquelle un objet d'art ou un bijou aléatoire est une pièce toute faite (l'art et les livres de Leo, et les vôtres sur la liste Custom Premade Art) au lieu d'être construit à partir d'un objet, d'un matériau et d'une gemme. 0 = jamais ; on peut toujours les choisir dans l'onglet Objets d'art. |
+| **Prix de revente complet pour les gemmes, bijoux et objets d'art** | Activé | Les gemmes, bijoux et objets d'art sont des marchandises : les marchands les achètent et les vendent à leur pleine valeur (le **Full Resale Price** de D35E). S'applique aux pièces générées et aux gemmes prises dans les compendiums du module. Désactivé : les marchands les achètent à moitié prix, comme les autres objets. |
+
+**Jets de valeur et valeurs de base** (le bouton du MJ) ouvre **Valeurs des gemmes et de l'art** : votre propre jet de valeur et valeur de base pour chacune des 6 valeurs de gemmes et des 12 valeurs d'art, et **Une valeur tirée n'est jamais inférieure à la valeur de base**. Voir [Gemmes, art et bijoux](fr-Gemmes-art-et-bijoux#jets-de-valeur-et-valeurs-de-base).
 
 ## Pièges, poisons et maladies d'Axecleft
 
@@ -68,3 +73,14 @@ Fournis par l'Armurerie, les Curiosités et les Pièges. Voir [Artisanat](fr-Art
 | **Kits de piège : progression de la fabrication** | Pièces d'argent (SRD) |
 
 Voir [Kits de piège](fr-Kits-de-piège#paramètres) pour le détail.
+
+## Suite d'outils d'Axecleft
+
+La section de chaque module d'Axecleft a un bouton **Suite d'outils d'Axecleft** (**Paramètres de la suite**). Il regroupe les paramètres partagés par tous les modules, pour tout le monde, joueurs compris :
+
+| Paramètre | Par défaut | Effet |
+|---|---|---|
+| **Afficher la fenêtre d'accueil au démarrage de Foundry (tout le monde dans ce monde)** | Activé | MJ seulement. Désactivé : personne dans ce monde ne voit la fenêtre d'accueil. |
+| **Me l'afficher** | Activé | Pour vous seul, dans ce navigateur. La fenêtre d'accueil a la même case (**Afficher ceci au démarrage de Foundry**). |
+
+La fenêtre d'accueil vous remercie d'utiliser la suite, donne les liens vers le [serveur Discord de la suite d'outils d'Axecleft](https://discord.gg/FRhPPwDWta) (aide, nouvelles et idées), le [Patreon d'Axecleft](https://www.patreon.com/Axecleft) et ce guide, et liste les modules d'Axecleft actifs dans le monde. **Afficher la fenêtre d'accueil** l'ouvre à tout moment.

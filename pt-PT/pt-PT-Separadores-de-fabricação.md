@@ -31,7 +31,7 @@ Adicione um bónus de melhoria e habilidades especiais a uma arma, armadura, esc
 | **Material** | Um material especial, ao comprar ou fabricar. |
 | **Enhancement** (melhoria) | +1 a +5, e **+6 to +20 (epic)** com **Epic** marcado. |
 | **Epic** (épico) | Permite melhoria épica. Exige **Epic items** ativado nas [definições de geração](pt-PT-Definições-de-geração#campanha). |
-| **Ability 1, 2…** (habilidade) | As habilidades especiais. As habilidades do SRD trazem os seus pré-requisitos nos dados do Armory. As habilidades psiónicas exigem Craft Psionic Arms and Armor (criar armas e armaduras psiónicas), com poderes no lugar de magias. |
+| **Ability 1, 2…** (habilidade) | As habilidades especiais. As habilidades do SRD trazem os seus pré-requisitos nos dados do Armory. As habilidades psiónicas exigem Craft Psionic Arms and Armor (criar armas e armaduras psiónicas), com poderes no lugar de magias. Quatro linhas; aparece outra sempre que todas estão preenchidas. |
 | **Bane foe** (inimigo da ruína) | Para *ruína*: o tipo de criatura. |
 | **Sheds light** (emite luz) | **No** ou **Yes**. SRD: o criador decide agora; não pode ser mudado depois. |
 | **Look** (aparência) | A aparência da luz: **From its abilities (or neutral)** ou um tema. |
@@ -40,7 +40,8 @@ Adicione um bónus de melhoria e habilidades especiais a uma arma, armadura, esc
 
 - **Nível de conjurador**: pelo menos 3 × o bónus de melhoria, e o nível de conjurador de cada habilidade.
 - **Habilidades personalizadas** (do Shared Data ou dos seus próprios itens de melhoria) são lidas da linha de construção da descrição delas. Veja [Como as exigências são encontradas](pt-PT-Fabricação#como-as-exigências-são-encontradas). Sem ela, o Mestre decide.
-- **Armas duplas** contam como duas armas para custo, tempo, XP e habilidades (SRD). Encante cada ponta separadamente.
+- **Armas duplas** contam como duas armas para custo, tempo, XP e habilidades (SRD). Uma secção **Other end (double weapons)** (a outra ponta) define a melhoria e as habilidades da outra ponta; as suas PO, XP e tempo somam-se. Melhorar uma arma dupla mantém a sua outra ponta. Veja [Forja](pt-PT-Forja#armas-duplas).
+- Passar de +10 sem itens épicos permitidos é um aviso nas notas de fabricação, não uma recusa.
 - Ao terminar, o item escolhido torna-se o item mágico.
 
 ### Aprimorar um item mágico
@@ -63,6 +64,7 @@ Armas, armaduras, escudos e munições mágicas específicas (*Flame Tongue*, *C
 |---|---|
 | **Kind** (tipo) | **Weapons** (armas), **Armor and shields** (armaduras e escudos) ou **Ammunition** (munição). |
 | **Item** | Escreva para buscar. |
+| **How many** (quantas) | Só munição, até 50. A munição mágica específica (*virote uivante*, *flecha assassina*…) tem preço por peça, por isso o preço, o custo, a XP e o tempo são multiplicados. |
 
 - As exigências vêm do bloco de estatísticas do SRD na descrição do item: o seu nível de conjurador, as suas magias e outros pré-requisitos.
 - Custo: o item obra-prima, mais metade do preço da magia em PO, e 1/25 em XP. Um **Cost** no bloco de estatísticas o substitui.

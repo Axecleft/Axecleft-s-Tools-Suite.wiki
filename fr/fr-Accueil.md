@@ -28,7 +28,7 @@ Chaque module fonctionne seul, et ils fonctionnent mieux ensemble. Les fenêtres
 
 ## Soutenir la suite
 
-Tous les modules sont gratuits. S'ils vous servent à votre table, vous pouvez soutenir leur développement sur [Patreon](https://www.patreon.com/Axecleft) : les mécènes reçoivent les nouvelles versions deux semaines avant tout le monde. Le bouton **Soutenir sur Patreon**, dans les paramètres de chaque module et dans le menu Outils d'Axecleft, ouvre la même page.
+Tous les modules sont gratuits. S'ils vous servent à votre table, vous pouvez soutenir leur développement sur [Patreon](https://www.patreon.com/Axecleft) : les mécènes reçoivent les nouvelles versions deux semaines avant tout le monde. La fenêtre d'accueil qui s'ouvre au démarrage de Foundry a le lien, tout comme le bouton **Suite d'outils d'Axecleft** dans les paramètres de chaque module.
 
 ## Obtenir de l'aide
 

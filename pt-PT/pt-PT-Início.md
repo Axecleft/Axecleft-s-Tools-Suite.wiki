@@ -28,7 +28,13 @@ Cada módulo funciona sozinho, e juntos funcionam melhor. As janelas **Treasure 
 - **Foundry VTT 13 e 14** com D35E 3.x: módulos na versão **1.14.x**.
 - **Foundry VTT 11** com D35E 2.4.3: módulos na versão **1.11.x** (transferências separados). Itens inteligentes exigem D35E 3.1 ou posterior, por isso ficam ocultos no Foundry 11.
 
+## Apoie o Tool Suite
+
+Todos os módulos são gratuitos. Se o ajudam à mesa, pode apoiar o desenvolvimento no [Patreon](https://www.patreon.com/Axecleft): os apoiantes recebem as novas versões duas semanas antes de toda a gente. A janela de boas-vindas que abre quando o Foundry arranca tem a ligação, tal como o botão **Axecleft's Tool Suite** nas definições de cada módulo.
+
 ## Como obter ajuda
+
+Esclareça dúvidas, partilhe ideias e acompanhe as novidades no [servidor de Discord do Axecleft's Tool Suite](https://discord.gg/FRhPPwDWta).
 
 Relate problemas ou ideias na página do módulo no GitHub (em inglês, se possível). Diga qual módulo e versão, quais versões do Foundry e do D35E, e onde clicou; uma captura de ecrã da janela e do console do navegador (F12) ajuda muito.
 

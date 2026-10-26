@@ -50,5 +50,20 @@ Vos propres gemmes, objets d'art, matériaux et gemmes d'ornement vont dans les 
 Dans **Configurer les paramètres → Gemmes d'Axecleft** :
 - **Variations de taille et de qualité des gemmes** : la valeur par défaut de la case Taille et qualité.
 - **Variations de qualité de l'art et des bijoux** : la valeur par défaut de la case Qualité des onglets Objets d'art et Bijoux.
+- **Pièces toutes faites dans l'art aléatoire (%)** : la fréquence à laquelle l'art aléatoire est une pièce toute faite (5 % par défaut ; 0 = jamais).
+- **Prix de revente complet pour les gemmes, bijoux et objets d'art** (activé par défaut) : les gemmes, bijoux et objets d'art sont des marchandises, donc les marchands les achètent et les vendent à leur pleine valeur (le **Full Resale Price** de D35E sur l'objet). S'applique aux pièces générées et aux gemmes prises dans les compendiums du module. Désactivé : les marchands les achètent à moitié prix, comme les autres objets.
 
-Désactivez-les pour des valeurs simples du SRD.
+Désactivez les variations pour des valeurs simples du SRD.
+
+## Jets de valeur et valeurs de base
+
+**Où :** Configurer les paramètres → Gemmes d'Axecleft → **Jets de valeur et valeurs de base** (MJ seulement).
+
+Chaque gemme, objet d'art et bijou a une **valeur de base** (ce qu'il semble valoir, tant qu'il n'est pas estimé) et un **jet de valeur** (sa vraie valeur, tirée quand il arrive à un personnage). La fenêtre **Valeurs des gemmes et de l'art** liste les 6 valeurs de gemmes (10 po à 5 000 po) et les 12 valeurs d'art, chacune avec le jet et la base du SRD à côté de vos propres cases.
+
+- Laissez une case vide pour garder la valeur du SRD.
+- Un jet peut utiliser des dés et `max()`, `min()`, `floor()`, `ceil()` et `round()` : `max(10, 4d4)` n'est jamais inférieur à 10.
+- **Une valeur tirée n'est jamais inférieure à la valeur de base** : l'applique à chaque gemme, objet d'art et bijou.
+- Les variations de taille et de qualité multiplient la valeur tirée.
+- Les gemmes prises dans les compendiums du module sont tirées avec les mêmes formules.
+- **Valeurs du SRD** vide vos cases. Les pièces déjà créées gardent leurs valeurs.

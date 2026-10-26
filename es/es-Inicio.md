@@ -30,7 +30,7 @@ Cada módulo funciona por sí solo, y juntos funcionan mejor. Las ventanas **Tre
 
 ## Apoya la suite
 
-Todos los módulos son gratuitos. Si te sirven en tu mesa, puedes apoyar su desarrollo en [Patreon](https://www.patreon.com/Axecleft): los mecenas reciben las nuevas versiones dos semanas antes que nadie. El botón **Support on Patreon** (apoyar en Patreon), en los ajustes de cada módulo y en el menú Axecleft's Tools, abre la misma página.
+Todos los módulos son gratuitos. Si te sirven en tu mesa, puedes apoyar su desarrollo en [Patreon](https://www.patreon.com/Axecleft): los mecenas reciben las nuevas versiones dos semanas antes que nadie. La ventana de bienvenida que se abre al iniciar Foundry tiene el enlace, igual que el botón **Axecleft's Tool Suite** en los ajustes de cada módulo.
 
 ## Obtener ayuda
 

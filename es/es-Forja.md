@@ -21,7 +21,7 @@ Crea a mano armas, armaduras, escudos y munición. Cualquier opción puede ser *
 
 ## Aptitudes especiales
 
-Hasta cuatro huecos de aptitud. Cada uno puede ser:
+Cuatro huecos de aptitud, y aparece otro cuando todos están llenos. Cada uno puede ser:
 - **None**;
 - **Random (by grade)**;
 - **Random psionic (by grade)** (psiónica aleatoria; solo mientras Psionics esté activado);
@@ -30,8 +30,17 @@ Hasta cuatro huecos de aptitud. Cada uno puede ser:
 Las listas de aptitudes están agrupadas: aptitudes de armas del SRD, de armaduras y escudos del SRD, sus versiones épicas y psiónicas, y **Your enhancements** (tus mejoras) de tus propios compendios.
 
 - **Bane foe** (enemigo predilecto): para *perdición*, el tipo de criatura que odia, o **Random (SRD table)**.
-- Cada aptitud necesita al menos una mejora de +1. El bonificador más las aptitudes no puede pasar de +10 a menos que se permitan objetos épicos.
+- Cada aptitud necesita al menos una mejora de +1. Si el bonificador más las aptitudes pasan de +10 sin permitir objetos épicos, la vista previa te avisa, pero el objeto se puede crear igualmente, con el precio de la fórmula normal (el límite del SRD lo puede flexibilizar el DJ). El tesoro aleatorio se queda en +10.
 - Se rechazan las aptitudes que no encajan con el objeto base, como *afilada* en una maza o *retornante* en una espada larga.
+
+## Armas dobles
+
+Cada extremo de un arma doble (espada de dos hojas, mayal doble terrible, bastón…) tiene su propio bonificador de mejora y sus propias aptitudes (SRD). Con un arma doble elegida aparece una sección **Other end (double weapons)** (el otro extremo, armas dobles) con sus propios huecos de mejora y aptitud.
+
+- El otro extremo tiene el precio de un arma propia: su precio se suma al del objeto, y sus aptitudes cuentan para los requisitos previos y el nivel de lanzador.
+- Sus aptitudes necesitan al menos un bonificador de +1 en ese extremo.
+- D35E da a un objeto un solo juego de mejoras, así que el bonificador y las aptitudes del otro extremo van en el nombre del objeto (*+1 Flaming Two-Bladed Sword (other end +1 frost)*), su descripción y una nota de ataque.
+- Las armas dobles mágicas aleatorias siguen el SRD: la mitad de las veces el otro extremo tiene el mismo bonificador, si no uno menos y sin aptitudes.
 
 ## Luz, inscripción y más
 

@@ -34,6 +34,7 @@ Los incluyen Armory, Curios y Traps. Consulta [Fabricación](es-Fabricación#aju
 | Ajuste | Por defecto | Qué hace |
 |---|---|---|
 | **Psionic share of magic arms and armor (%)** (proporción psiónica de armas y armaduras mágicas) | 10 | Regla de la casa, mientras Psionics esté activado (Treasure Generator → Generation settings): esta proporción de las armas, armaduras y escudos mágicos aleatorios que reciben aptitudes especiales las tira en las tablas de aptitudes psiónicas del SRD. 0 = ninguna. |
+| **Special material share of random magic arms (%)** (proporción de materiales especiales en armas mágicas aleatorias) | 5 | Esta proporción de las armas, munición, armaduras y escudos mágicos aleatorios está hecha de un material especial que les conviene (adamantina, hierro frío, plata alquímica, madera oscura, mitral, piel de dragón), con el precio del SRD. Las reglas básicas dan 96–100 en d% (5 %). 0 = ninguno. |
 
 ## Axecleft's Curios
 
@@ -55,6 +56,10 @@ Los incluyen Armory, Curios y Traps. Consulta [Fabricación](es-Fabricación#aju
 |---|---|---|
 | **Gem size & quality variations** (variaciones de tamaño y calidad de las gemas) | Activado | Las gemas aleatorias usan los tamaños (Tiny a Huge) y calidades (Flawed a Exceptional) de la casa. Desactivado: gemas simples con valor del SRD. El generador tiene la misma casilla para cambios puntuales. |
 | **Art & jewelry quality variations** (variaciones de calidad del arte y las joyas) | Activado | El arte y las joyas aleatorios usan las facturas de la casa (Junk a Masterpiece). Desactivado: valores de arte simples del SRD. |
+| **Premade pieces in random art (%)** (piezas prefabricadas en el arte aleatorio) | 5 | Con qué frecuencia un objeto de arte o una joya aleatorios es una pieza prefabricada (el arte y los libros de Leo, y las tuyas de la lista Custom Premade Art) en lugar de construirse a partir de un objeto, un material y una gema. 0 = nunca; aún se pueden elegir en la pestaña Art Objects. |
+| **Full resale price for gems, jewelry and art** (precio de reventa completo para gemas, joyas y arte) | Activado | Las gemas, joyas y objetos de arte son bienes de comercio: los mercaderes los compran y venden por su valor completo (el **Full Resale Price** de D35E). Se aplica a las piezas generadas y a las gemas tomadas de los compendios del módulo. Desactivado: los mercaderes los compran a mitad de precio, como los demás objetos. |
+
+**Value rolls and base values** (tiradas de valor y valores base; el botón del DJ) abre **Gem and art values** (valores de gemas y arte): tu propia tirada de valor y valor base para cada uno de los 6 valores de gemas y los 12 valores de arte, y **A rolled value is never below the base value** (un valor tirado nunca es inferior al valor base). Consulta [Gemas, arte y joyas](es-Gemas-arte-y-joyas).
 
 ## Axecleft's Traps, Poisons, and Diseases
 
@@ -69,10 +74,13 @@ Los incluyen Armory, Curios y Traps. Consulta [Fabricación](es-Fabricación#aju
 
 Consulta [Kits de trampa](es-Kits-de-trampa#ajustes) para los detalles.
 
-## Join the Discord (unirse al Discord)
+## Axecleft's Tool Suite
 
-La sección de cada módulo de Axecleft también tiene **Join the Discord** y un botón **Open Discord** (abrir Discord). Abre el [servidor de Discord de Axecleft's Tool Suite](https://discord.gg/FRhPPwDWta) en tu navegador, para ayuda, novedades e ideas. Todos, también los jugadores, tienen además un botón **Join the Discord** en el menú Axecleft's Tools.
+La sección de cada módulo de Axecleft tiene un botón **Axecleft's Tool Suite** (**Tool Suite settings**, ajustes de la suite). Reúne los ajustes que comparten todos los módulos, para todos, también los jugadores:
 
-## Support on Patreon (apoyar en Patreon)
+| Ajuste | Por defecto | Qué hace |
+|---|---|---|
+| **Show the welcome window when Foundry starts (everyone in this world)** (mostrar la ventana de bienvenida al iniciar Foundry, a todos en este mundo) | Activado | Solo el DJ. Desactivado: nadie en este mundo ve la ventana de bienvenida. |
+| **Show it to me** (mostrármela) | Activado | Solo para ti, en este navegador. La ventana de bienvenida tiene la misma casilla (**Show this when Foundry starts**, mostrar esto al iniciar Foundry). |
 
-La sección de cada módulo de Axecleft empieza con **Support on Patreon** y un botón **Open Patreon** (abrir Patreon). Abre el [Patreon de Axecleft](https://www.patreon.com/Axecleft) en tu navegador y no cambia nada en tu mundo. Los jugadores también lo ven; el DJ tiene además un botón **Support on Patreon** en el menú Axecleft's Tools.
+La ventana de bienvenida te da las gracias por usar la suite, tiene los enlaces al [servidor de Discord de Axecleft's Tool Suite](https://discord.gg/FRhPPwDWta) (ayuda, novedades e ideas), al [Patreon de Axecleft](https://www.patreon.com/Axecleft) y a esta guía, y lista los módulos de Axecleft activos en el mundo. **Show the welcome window** (mostrar la ventana de bienvenida) la abre en cualquier momento.

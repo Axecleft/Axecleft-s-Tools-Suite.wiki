@@ -21,7 +21,7 @@ Crie à mão armas, armaduras, escudos e munição. Qualquer opção pode ser **
 
 ## Habilidades especiais
 
-Até quatro espaços de habilidade. Cada um pode ser:
+Quatro espaços de habilidade, e aparece outro sempre que todos estão preenchidos. Cada um pode ser:
 - **None**;
 - **Random (by grade)**;
 - **Random psionic (by grade)** (psiónica aleatória; só enquanto Psionics estiver ativado);
@@ -30,8 +30,17 @@ Até quatro espaços de habilidade. Cada um pode ser:
 As listas de habilidades são agrupadas: habilidades de armas do SRD, de armaduras e escudos do SRD, as suas versões épicas e psiónicas, e **Your enhancements** (as suas melhorias) dos seus próprios compêndios.
 
 - **Bane foe** (inimigo da ruína): para *ruína*, o tipo de criatura que ela odeia, ou **Random (SRD table)**.
-- Cada habilidade exige pelo menos uma melhoria +1. O bónus mais as habilidades não pode passar de +10, a menos que itens épicos sejam permitidos.
+- Cada habilidade exige pelo menos uma melhoria +1. Se o bónus mais as habilidades passarem de +10 sem itens épicos permitidos, a pré-visualização avisa, mas o item ainda pode ser criado, com o preço da fórmula normal (o limite do SRD é do Mestre flexibilizar). O tesouro aleatório fica em +10.
 - Habilidades que não servem para o item base são recusadas, como *afiada* numa maça ou *retornável* numa espada longa.
+
+## Armas duplas
+
+Cada ponta de uma arma dupla (espada de duas lâminas, mangual duplo atroz, bordão…) tem o seu próprio bónus de melhoria e as suas próprias habilidades (SRD). Com uma arma dupla escolhida aparece uma secção **Other end (double weapons)** (a outra ponta, armas duplas) com os seus próprios espaços de melhoria e habilidade.
+
+- A outra ponta tem o preço de uma arma própria: o seu preço soma-se ao do item, e as suas habilidades contam para os pré-requisitos e o nível de conjurador.
+- As suas habilidades exigem pelo menos um bónus +1 nessa ponta.
+- O D35E dá a um item um só conjunto de melhorias, por isso o bónus e as habilidades da outra ponta vão no nome do item (*+1 Flaming Two-Bladed Sword (other end +1 frost)*), na sua descrição e numa nota de ataque.
+- As armas duplas mágicas aleatórias seguem o SRD: metade das vezes a outra ponta tem o mesmo bónus, senão um a menos e sem habilidades.
 
 ## Luz, inscrição e mais
 

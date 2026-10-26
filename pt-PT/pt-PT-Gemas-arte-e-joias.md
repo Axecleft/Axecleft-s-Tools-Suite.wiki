@@ -50,5 +50,20 @@ As suas próprias gemas, objetos de arte, materiais e gemas de adorno vão nas p
 Em **Configure Settings → Axecleft's Gemstones** (configurar opções):
 - **Gem size & quality variations** (variações de tamanho e qualidade das gemas): a predefinição da caixa Size & quality.
 - **Art & jewelry quality variations** (variações de qualidade da arte e das joias): a predefinição da caixa Quality dos separadores Art Objects e Jewelry.
+- **Premade pieces in random art (%)** (peças prontas na arte aleatória): com que frequência a arte aleatória é uma peça pronta (5% por predefinição; 0 = nunca).
+- **Full resale price for gems, jewelry and art** (preço de revenda integral para gemas, joias e arte; ativado por predefinição): gemas, joias e objetos de arte são mercadorias, por isso os mercadores compram-nos e vendem-nos pelo valor integral (o **Full Resale Price** do D35E no item). Vale para as peças geradas e para as gemas tiradas dos compêndios do módulo. Desativado: os mercadores compram-nas a metade do preço, como os outros itens.
 
-Desative-as para valores simples do SRD.
+Desative as variações para valores simples do SRD.
+
+## Value rolls and base values (lançamentos de valor e valores base)
+
+**Onde:** Configure Settings → Axecleft's Gemstones → **Value rolls and base values** (só o Mestre).
+
+Cada gema, objeto de arte e joia tem um **valor base** (o que parece valer, até ser avaliado) e um **lançamento de valor** (o seu valor real, lançado quando chega a um personagem). A janela **Gem and art values** (valores de gemas e arte) lista os 6 valores de gemas (10 PO a 5.000 PO) e os 12 valores de arte, cada um com o lançamento e a base do SRD ao lado das suas próprias caixas.
+
+- Deixe uma caixa vazia para manter a do SRD.
+- Um lançamento pode usar dados e `max()`, `min()`, `floor()`, `ceil()` e `round()`: `max(10, 4d4)` nunca fica abaixo de 10.
+- **A rolled value is never below the base value** (um valor lançado nunca fica abaixo do valor base): aplica isso a toda gema, objeto de arte e joia.
+- As variações de tamanho e qualidade multiplicam o valor lançado.
+- As gemas tiradas dos compêndios do módulo usam as mesmas fórmulas.
+- **SRD values** (valores do SRD) esvazia as suas caixas. As peças já criadas mantêm os seus valores.

@@ -31,7 +31,7 @@ Ajoutez un bonus d'altération et des propriétés spéciales à une arme, une a
 | **Matériau** | Un matériau spécial, pour l'achat ou la fabrication. |
 | **Altération** | +1 à +5, et **+6 à +20 (épique)** avec **Épique** coché. |
 | **Épique** | Autorise une altération épique. Demande **Objets épiques** activé dans les [Réglages de génération](fr-Réglages-de-génération#campagne). |
-| **Propriété 1, 2…** | Les propriétés spéciales. Les propriétés du SRD portent leurs conditions préalables dans les données de l'Armurerie. Les propriétés psioniques demandent Création d'armes et armures psioniques, avec des pouvoirs à la place des sorts. |
+| **Propriété 1, 2…** | Les propriétés spéciales. Les propriétés du SRD portent leurs conditions préalables dans les données de l'Armurerie. Les propriétés psioniques demandent Création d'armes et armures psioniques, avec des pouvoirs à la place des sorts. Quatre lignes ; une autre apparaît dès que toutes sont remplies. |
 | **Ennemi juré** | Pour *tueuse* : le type de créature. |
 | **Diffuse de la lumière** | **Non** ou **Oui**. SRD : le créateur décide maintenant ; cela ne peut pas être changé ensuite. |
 | **Apparence** | L'aspect de la lumière : **D'après ses propriétés (ou neutre)**, ou un thème. |
@@ -40,7 +40,8 @@ Ajoutez un bonus d'altération et des propriétés spéciales à une arme, une a
 
 - **Niveau de lanceur de sort** : au moins 3 × le bonus d'altération, et le niveau de lanceur de sort propre à chaque propriété.
 - Les **propriétés personnalisées** (de Shared Data ou de vos propres objets d'altération) sont lues d'après la ligne de fabrication de leur description. Voir [Comment les conditions sont trouvées](fr-Artisanat#comment-les-conditions-sont-trouvées). Sans elle, c'est le MJ qui décide.
-- Les **armes doubles** comptent comme deux armes pour le coût, le temps, les PX et les propriétés (SRD). Enchantez chaque tête séparément.
+- Les **armes doubles** comptent comme deux armes pour le coût, le temps, les PX et les propriétés (SRD). Une section **Autre extrémité (armes doubles)** fixe l'altération et les propriétés de l'autre extrémité ; ses po, PX et temps s'ajoutent. Améliorer une arme double garde son autre extrémité. Voir [Forge](fr-Forge#armes-doubles).
+- Au-delà de +10 sans objets épiques autorisés, c'est un avertissement dans les notes d'artisanat, pas un refus.
 - Une fois terminé, l'objet choisi devient l'objet magique.
 
 ### Améliorer un objet magique
@@ -63,6 +64,7 @@ Les armes, armures, boucliers et munitions magiques spécifiques (*Langue de feu
 |---|---|
 | **Type** | **Armes**, **Armures et boucliers**, ou **Munitions**. |
 | **Objet** | Tapez pour chercher. |
+| **Combien** | Munitions seulement, jusqu'à 50. Les munitions magiques spécifiques (*carreau hurleur*, *flèche tueuse*…) ont un prix à l'unité, donc le prix, le coût, les PX et le temps sont multipliés. |
 
 - Les conditions viennent du bloc de statistiques du SRD dans la description de l'objet : son niveau de lanceur de sort, ses sorts et ses autres conditions préalables.
 - Coût : l'objet de maître, plus la moitié du prix de la magie en po, et 1/25 en PX. Un **Cost** dans le bloc de statistiques le remplace.

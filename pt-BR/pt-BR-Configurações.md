@@ -34,6 +34,7 @@ Incluídas pelo Armory, Curios e Traps. Veja [Fabricação](pt-BR-Fabricação#c
 | Configuração | Padrão | O que faz |
 |---|---|---|
 | **Psionic share of magic arms and armor (%)** (parcela psiônica de armas e armaduras mágicas) | 10 | Regra da casa, enquanto Psionics estiver ativado (Treasure Generator → Generation settings): essa parcela das armas, armaduras e escudos mágicos aleatórios que recebem habilidades especiais as rola nas tabelas de habilidades psiônicas do SRD. 0 = nenhuma. |
+| **Special material share of random magic arms (%)** (parcela de materiais especiais nas armas mágicas aleatórias) | 5 | Essa parcela das armas, munições, armaduras e escudos mágicos aleatórios é feita de um material especial adequado (adamante, ferro frio, prata alquímica, madeira escura, mithral, couro de dragão), com o preço do SRD. As regras básicas dão 96–100 no d% (5%). 0 = nenhuma. |
 
 ## Axecleft's Curios
 
@@ -55,6 +56,10 @@ Incluídas pelo Armory, Curios e Traps. Veja [Fabricação](pt-BR-Fabricação#c
 |---|---|---|
 | **Gem size & quality variations** (variações de tamanho e qualidade das gemas) | Ativado | As gemas aleatórias usam os tamanhos (Tiny a Huge) e qualidades (Flawed a Exceptional) da casa. Desativado: gemas simples com valor do SRD. O gerador tem a mesma caixa para mudanças pontuais. |
 | **Art & jewelry quality variations** (variações de qualidade da arte e das joias) | Ativado | A arte e as joias aleatórias usam os acabamentos da casa (Junk a Masterpiece). Desativado: valores de arte simples do SRD. |
+| **Premade pieces in random art (%)** (peças prontas na arte aleatória) | 5 | Com que frequência um objeto de arte ou uma joia aleatória é uma peça pronta (a arte e os livros de Leo, e as suas da lista Custom Premade Art) em vez de ser montada a partir de um objeto, um material e uma gema. 0 = nunca; ainda podem ser escolhidas na aba Art Objects. |
+| **Full resale price for gems, jewelry and art** (preço de revenda integral para gemas, joias e arte) | Ativado | Gemas, joias e objetos de arte são mercadorias: os mercadores os compram e vendem pelo valor integral (o **Full Resale Price** do D35E). Vale para as peças geradas e para as gemas tiradas dos compêndios do módulo. Desativado: os mercadores as compram pela metade do preço, como os outros itens. |
+
+**Value rolls and base values** (rolagems de valor e valores base; o botão do Mestre) abre **Gem and art values** (valores de gemas e arte): a sua própria rolagem de valor e valor base para cada um dos 6 valores de gemas e dos 12 valores de arte, e **A rolled value is never below the base value** (um valor rolado nunca fica abaixo do valor base). Veja [Gemas, arte e joias](pt-BR-Gemas-arte-e-joias).
 
 ## Axecleft's Traps, Poisons, and Diseases
 
@@ -68,3 +73,14 @@ Incluídas pelo Armory, Curios e Traps. Veja [Fabricação](pt-BR-Fabricação#c
 | **Trap kits: crafting progress** | Silver pieces (SRD) |
 
 Veja [Kits de armadilha](pt-BR-Kits-de-armadilha#configurações) para os detalhes.
+
+## Axecleft's Tool Suite
+
+A seção de cada módulo de Axecleft tem um botão **Axecleft's Tool Suite** (**Tool Suite settings**, configurações da suite). Ele reúne as configurações que todos os módulos compartilham, para todos, inclusive os jogadores:
+
+| Configuração | Padrão | O que faz |
+|---|---|---|
+| **Show the welcome window when Foundry starts (everyone in this world)** (mostrar a janela de boas-vindas quando o Foundry inicia, para todos neste mundo) | Ativado | Só o Mestre. Desativado: ninguém neste mundo vê a janela de boas-vindas. |
+| **Show it to me** (mostrar para mim) | Ativado | Só para você, neste navegador. A janela de boas-vindas tem a mesma caixa (**Show this when Foundry starts**, mostrar isto quando o Foundry inicia). |
+
+A janela de boas-vindas agradece por usar a suite, tem os links para o [servidor do Discord do Axecleft's Tool Suite](https://discord.gg/FRhPPwDWta) (ajuda, novidades e ideias), o [Patreon de Axecleft](https://www.patreon.com/Axecleft) e este guia, e lista os módulos de Axecleft ativos no mundo. **Show the welcome window** (mostrar a janela de boas-vindas) a abre a qualquer momento.

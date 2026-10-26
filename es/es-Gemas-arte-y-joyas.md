@@ -50,5 +50,20 @@ Tus propias gemas, objetos de arte, materiales y gemas de adorno van en las pág
 En **Configure Settings → Axecleft's Gemstones** (configurar ajustes):
 - **Gem size & quality variations** (variaciones de tamaño y calidad de las gemas): el valor por defecto de la casilla Size & quality.
 - **Art & jewelry quality variations** (variaciones de calidad del arte y las joyas): el valor por defecto de la casilla Quality de las pestañas Art Objects y Jewelry.
+- **Premade pieces in random art (%)** (piezas prefabricadas en el arte aleatorio): con qué frecuencia el arte aleatorio es una pieza prefabricada (5 % por defecto; 0 = nunca).
+- **Full resale price for gems, jewelry and art** (precio de reventa completo para gemas, joyas y arte; activado por defecto): las gemas, joyas y objetos de arte son bienes de comercio, así que los mercaderes los compran y venden por su valor completo (el **Full Resale Price** de D35E en el objeto). Se aplica a las piezas generadas y a las gemas tomadas de los compendios del módulo. Desactivado: los mercaderes los compran a mitad de precio, como los demás objetos.
 
-Desactívalos para valores simples del SRD.
+Desactiva las variaciones para valores simples del SRD.
+
+## Value rolls and base values (tiradas de valor y valores base)
+
+**Dónde:** Configure Settings → Axecleft's Gemstones → **Value rolls and base values** (solo el DJ).
+
+Cada gema, objeto de arte y joya tiene un **valor base** (lo que parece valer, hasta que se tasa) y una **tirada de valor** (su valor real, que se tira cuando llega a un personaje). La ventana **Gem and art values** (valores de gemas y arte) lista los 6 valores de gemas (10 po a 5.000 po) y los 12 valores de arte, cada uno con la tirada y la base del SRD junto a tus propias casillas.
+
+- Deja una casilla vacía para mantener la del SRD.
+- Una tirada puede usar dados y `max()`, `min()`, `floor()`, `ceil()` y `round()`: `max(10, 4d4)` nunca es menor que 10.
+- **A rolled value is never below the base value** (un valor tirado nunca es inferior al valor base): lo aplica a toda gema, objeto de arte y joya.
+- Las variaciones de tamaño y calidad multiplican el valor tirado.
+- Las gemas tomadas de los compendios del módulo se tiran con las mismas fórmulas.
+- **SRD values** (valores del SRD) vacía tus casillas. Las piezas ya creadas conservan sus valores.

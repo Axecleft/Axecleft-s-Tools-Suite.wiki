@@ -21,7 +21,7 @@ Créez à la main des armes, armures, boucliers et munitions. Chaque choix peut 
 
 ## Propriétés spéciales
 
-Jusqu'à quatre emplacements de propriété. Chacun peut être :
+Quatre emplacements de propriété, et un autre apparaît dès que tous sont remplis. Chacun peut être :
 - **Aucun** ;
 - **Aléatoire (selon la catégorie)** ;
 - **Psionique aléatoire (selon la catégorie)** (seulement si Psioniques est activé) ;
@@ -30,8 +30,17 @@ Jusqu'à quatre emplacements de propriété. Chacun peut être :
 Les listes de propriétés sont groupées : propriétés d'armes du SRD, propriétés d'armures et de boucliers du SRD, leurs versions épiques et psioniques, et **Vos altérations** tirées de vos propres compendiums.
 
 - **Ennemi juré** : pour *tueuse*, le type de créature qu'elle hait, ou **Aléatoire (table du SRD)**.
-- Chaque propriété demande au moins une altération de +1. Le bonus plus les propriétés ne peuvent pas dépasser +10, sauf si les objets épiques sont autorisés.
+- Chaque propriété demande au moins une altération de +1. Si le bonus plus les propriétés dépassent +10 sans que les objets épiques soient autorisés, l'aperçu vous avertit, mais l'objet peut quand même être créé, au prix de la formule normale (la limite du SRD est au MJ de l'assouplir). Le trésor aléatoire reste à +10.
 - Les propriétés qui ne conviennent pas à l'objet de base sont refusées, comme *acérée* sur une masse ou *boomerang* sur une épée longue.
+
+## Armes doubles
+
+Chaque extrémité d'une arme double (épée à deux lames, double fléau terrible, bâton…) a son propre bonus d'altération et ses propres propriétés (SRD). Quand une arme double est choisie, une section **Autre extrémité (armes doubles)** apparaît, avec ses propres emplacements d'altération et de propriété.
+
+- L'autre extrémité a le prix d'une arme à part entière : son prix s'ajoute à celui de l'objet, et ses propriétés comptent pour les conditions préalables et le niveau de lanceur de sort.
+- Ses propriétés demandent au moins un bonus de +1 sur cette extrémité.
+- D35E ne donne à un objet qu'un seul jeu d'altérations, donc le bonus et les propriétés de l'autre extrémité vont dans le nom de l'objet (*Épée à deux lames de feu +1 (autre extrémité +1 de froid)*), sa description et une note d'attaque.
+- Les armes doubles magiques aléatoires suivent le SRD : une fois sur deux, l'autre extrémité a le même bonus, sinon un de moins sans propriété.
 
 ## Lumière, inscription et plus
 

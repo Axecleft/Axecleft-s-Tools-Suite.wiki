@@ -31,7 +31,7 @@ Añade un bonificador de mejora y aptitudes especiales a un arma, armadura, escu
 | **Material** | Un material especial, al comprarlo o fabricarlo. |
 | **Enhancement** (mejora) | +1 a +5, y **+6 to +20 (epic)** con **Epic** marcado. |
 | **Epic** (épico) | Permite una mejora épica. Necesita **Epic items** activado en los [ajustes de generación](es-Ajustes-de-generación#campaña). |
-| **Ability 1, 2…** (aptitud) | Las aptitudes especiales. Las aptitudes del SRD llevan sus requisitos previos en los datos de Armory. Las aptitudes psiónicas necesitan Craft Psionic Arms and Armor (fabricar armas y armaduras psiónicas), con poderes en lugar de conjuros. |
+| **Ability 1, 2…** (aptitud) | Las aptitudes especiales. Las aptitudes del SRD llevan sus requisitos previos en los datos de Armory. Las aptitudes psiónicas necesitan Craft Psionic Arms and Armor (fabricar armas y armaduras psiónicas), con poderes en lugar de conjuros. Cuatro filas; aparece otra cuando todas están llenas. |
 | **Bane foe** (enemigo predilecto) | Para *perdición*: el tipo de criatura. |
 | **Sheds light** (emite luz) | **No** o **Yes**. SRD: el creador lo decide ahora; no se puede cambiar después. |
 | **Look** (aspecto) | El aspecto de la luz: **From its abilities (or neutral)** o un tema. |
@@ -40,7 +40,8 @@ Añade un bonificador de mejora y aptitudes especiales a un arma, armadura, escu
 
 - **Nivel de lanzador**: al menos 3 × el bonificador de mejora, y el nivel de lanzador propio de cada aptitud.
 - Las **aptitudes personalizadas** (de Shared Data o de tus propios objetos de mejora) se leen de la línea de construcción de su descripción. Consulta [Cómo se encuentran los requisitos](es-Fabricación#cómo-se-encuentran-los-requisitos). Sin ella, decide el DJ.
-- Las **armas dobles** cuentan como dos armas para el coste, el tiempo, los PX y las aptitudes (SRD). Encanta cada extremo por separado.
+- Las **armas dobles** cuentan como dos armas para el coste, el tiempo, los PX y las aptitudes (SRD). Una sección **Other end (double weapons)** (el otro extremo) fija la mejora y las aptitudes del otro extremo; sus po, PX y tiempo se suman. Mejorar un arma doble conserva su otro extremo. Consulta [Forja](es-Forja#armas-dobles).
+- Pasar de +10 sin permitir objetos épicos es un aviso en las notas de fabricación, no un rechazo.
 - Al terminar, el objeto elegido se convierte en el objeto mágico.
 
 ### Mejorar un objeto mágico
@@ -63,6 +64,7 @@ Armas, armaduras, escudos y munición mágicos específicos (*Flame Tongue*, *Ce
 |---|---|
 | **Kind** (tipo) | **Weapons** (armas), **Armor and shields** (armaduras y escudos) o **Ammunition** (munición). |
 | **Item** (objeto) | Escribe para buscar. |
+| **How many** (cuántas) | Solo munición, hasta 50. La munición mágica específica (*virote chillón*, *flecha asesina*…) tiene precio por pieza, así que el precio, el coste, los PX y el tiempo se multiplican. |
 
 - Los requisitos salen del bloque de estadísticas del SRD en la descripción del objeto: su nivel de lanzador, sus conjuros y sus demás requisitos previos.
 - Coste: el objeto de gran calidad, más la mitad del precio de la magia en po, y 1/25 en PX. Un **Cost** en el bloque de estadísticas lo sustituye.
